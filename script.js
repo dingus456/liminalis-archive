@@ -254,7 +254,7 @@ const backroomsDatabase = [
         hazard: "CLASS 4-EG",
         image: "images/Dith.jpg",
            structureImages: [
-               "images/Dis-Core.jpg",  
+               "images/Dis-CORE.jpg",  
         ],
         translations: {
             ru: {
