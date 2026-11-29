@@ -92,7 +92,7 @@ const backroomsDatabase = [
         type: "liminalityM",
         hazard: "CLASS 1-E",
         image: "images/Janus-New.jpg", 
-        structureimages: [
+        structureImages: [
             "images/Janus-Elevator.jpg",
             "images/JanusRenderRemade.png",
             "images/Janus-SmallGap.jpg"
@@ -121,7 +121,7 @@ const backroomsDatabase = [
     type: "satellite",
     hazard: "CLASS 3-E",
     image: "images/Janus-A-New.png",
-    structureimages: [
+    structureImages: [
      "images/JanusAB-Bridge.jpg"
     ],
     translations: {
