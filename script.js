@@ -389,17 +389,17 @@ en: {
         translations: {
         ru: {
             title: "СКОТОС",
-            description: "Скотос является архитектурным близнецом Мендациуса, однако полностью лишён его сенсорных иллюзий и энергетической активности, представляя собой истинный, неосвещённый облик данного типа конструкций. Сектор представляет собой бесконечную сеть пустых, холодных коридоров и комнат из голого серого бетона с открытыми прямоугольными проёмами без дверных полотен. В отличие от Мендациуса, в Скотосе полностью отсутствует психологическое воздействие, освещение погружено в абсолютную непроглядную тьму, а пространство подчиняется строгой евклидовой геометрии (см. Глоссарий). Данный сектор замыкает Основной Список Лиминалей НИЗФА.",
+            description: "Скотос является архитектурным близнецом Мендациуса, однако полностью лишён его сенсорных иллюзий и энергетической активности, представляя собой истинный, неосвещённый облик данного типа конструкций. Данная Лиминаль представляет собой бесконечную сеть пустых, холодных коридоров и комнат из голого серого бетона с открытыми прямоугольными проёмами без дверных полотен. В отличие от Мендациуса, в Скотосе полностью отсутствует психологическое воздействие, освещение погружено в абсолютную непроглядную тьму, а пространство подчиняется строгой евклидовой геометрии (см. Глоссарий). Данный сектор замыкает Основной Список Лиминалей НИЗФА.",
             biosphere: "Отсутствует.",
             structures: "Отсутствует.",
-            tips: "Выход из Скотоса на данный момент не обнаружен. Категорически не рекомендуется проникать в сектор без мощных автономных источников света и запаса провизии. В условиях полной сенсорной депривации и отсутствия ориентиров перемещение по коридорам не даёт тактического преимущества и лишь ускоряет истощение ресурсов.",
+            tips: "Выход из Скотоса на данный момент не обнаружен. Категорически не рекомендуется проникать в данную Лиминаль без мощных автономных источников света и запаса провизии. В условиях полной сенсорной депривации и отсутствия ориентиров перемещение по коридорам не даёт тактического преимущества и лишь ускоряет истощение ресурсов.",
             hazardClass: "Безнадёжный."
             },
         en: {
             title: "SCOTOS",
-            description: "Skotos is an architectural twin to Mendacius; however, it is entirely devoid of the latter’s sensory illusions and energetic activity, representing the true, unilluminated form of this type of structure. The sector consists of an infinite network of empty, cold corridors and rooms made of bare gray concrete, featuring open rectangular apertures in place of doors. Unlike Mendacius, Skotos exerts no psychological influence whatsoever; it is shrouded in absolute, impenetrable darkness, and the space adheres strictly to Euclidean geometry (see Glossary). This sector concludes the NESBFA's Main Liminalities list.",
+            description: "Scotos is an architectural twin to Mendacius; however, it is entirely devoid of the latter’s sensory illusions and energetic activity, representing the true, unilluminated form of this type of structure. This Liminality consists of an infinite network of empty, cold corridors and rooms made of bare gray concrete, featuring open rectangular apertures in place of doors. Unlike Mendacius, Skotos exerts no psychological influence whatsoever; it is shrouded in absolute, impenetrable darkness, and the space adheres strictly to Euclidean geometry (see Glossary). This sector concludes the NESBFA's Main Liminalities list.",
             biosphere: "None.",
-            structures: "None.".
+            structures: "None.",
             tips: "No exit from Scotos has been discovered to date. Entering the sector without powerful, independent light sources and a supply of provisions is strictly discouraged. Given the conditions of total sensory deprivation and the complete absence of landmarks, moving through the corridors offers no tactical advantage and only serves to accelerate the depletion of resources.",
             hazardClass: "Hopeless."
             }
