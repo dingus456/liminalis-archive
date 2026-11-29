@@ -1322,7 +1322,7 @@ function displayDatabase(items) {
         const isLiminal = liminalTypes.includes(item.type);
 
         const biosphereHTML = (isLiminal && data.biosphere)
-        ? `<p class="item-desc"><strong>${ui.biosphereTitle}</strong> ${data.biosphere}</p>`
+        ? `<p class="item-desc"><strong>${ui.floraTitle}</strong> ${data.biosphere}</p>`
         : "";
 
         const extraImagesHTML = (Array.isArray(item.structureImages) && item.structureImages.length > 0)
@@ -1333,7 +1333,7 @@ function displayDatabase(items) {
 
         const structuresHTML = (isLiminal && data.structures)
         ? `<div class="item-desc">
-           <p><strong>${ui.structuresTitle}</strong> ${data.structures}</p>
+           <p><strong>${ui.POItitle}</strong> ${data.structures}</p>
            ${extraImagesHTML}
          </div>`
         : "";
