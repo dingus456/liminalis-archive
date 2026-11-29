@@ -14,17 +14,19 @@ const uiTranslations = {
         catObjects: "ЯВЛЕНИЯ (phen_num)",
         descTitle: "Описание:",
         tipsTitle: "Советы:",
+        floraTitle: "Биосфера:",
+        POItitle: "Особые структуры:",
         noResults: "[ОШИБКА: ИНФОРМАЦИЯ НЕ НАЙДЕНА (404)]",
-        footer: "Собственность НЗФА (Национальное исследование Запредельного и Фористуральная Администрация) © 2001-2026. Проходим сквозь слои реальности.",
+        footer: "Собственность НИЗФА (Национальное Исследование Запредельного и Фористуральная Администрация) © 2001-2026. Проходим сквозь слои реальности.",
         // Новые переводы для внутреннего квадратика:
         characteristic: "[ХАРАКТЕРИСТИКА]",
         behavior: "[СТАТУС ПОВЕДЕНИЯ]",
-        archiveStatus: "[АРХИВ НЗФА]",
+        archiveStatus: "[АРХИВ НИЗФА]",
         archiveAvailable: "ДОСТУПЕН",
         catForum: "ПРОТОКОЛЫ СВЯЗИ",
         catSatellite: "СПУТНИКИ (lim_num-let)",
         glossaryBtn: "[СПРАВКА / ГЛОССАРИЙ]",
-        glossaryTitle: "▲ ТЕХНИЧЕСКИЙ ГЛОССАРИЙ НЗФА // СПРАВОЧНЫЙ МАТЕРИАЛ",
+        glossaryTitle: "▲ ТЕХНИЧЕСКИЙ ГЛОССАРИЙ НИЗФА // СПРАВОЧНЫЙ МАТЕРИАЛ",
         glossaryData: `
             <div class="archive-card mechanical">
                 <h3 class="item-title" style="color: #39ff14; border-bottom: 1px dashed #39ff14; padding-bottom: 5px;">1. ПРОСТРАНСТВЕННЫЙ ШОВ (Spatial Seam)</h3>
@@ -54,15 +56,17 @@ const uiTranslations = {
         catObjects: "PHENOMENA (phen_num)",
         descTitle: "Description:",
         tipsTitle: "Tips:",
+        floraTitle: "Biosphere:",
+        POItitle: "Special Structures:",
         noResults: "[ERROR: DATA NOT FOUND (404)]",
         footer: "Property of NESBFA (National Exploring of Something Beyond and Foristuality Administration) © 2001-2026. Going through the layers of Reality",
         characteristic: "[CHARACTERISTICS]",
         behavior: "[BEHAVIOR STATUS]",
-        archiveStatus: "[NBFA ARCHIVE]",
+        archiveStatus: "[NESBFA ARCHIVE]",
         archiveAvailable: "AVAILABLE",
         catForum: "COMMUNICATION LOGS",
         catSatellite: "SATELLITES (lim_num-let)",
-          glossaryBtn: "[NBFA GLOSSARY]",
+          glossaryBtn: "[NESBFA GLOSSARY]",
         glossaryTitle: "▲ NESBFA TECHNICAL GLOSSARY // REFERENCE MATERIAL",
         glossaryData: `
             <div class="archive-card mechanical">
@@ -86,40 +90,56 @@ const backroomsDatabase = [
     {
         id: "LIM_0001",
         type: "liminalityM",
-        hazard: "CLASS 0",
+        hazard: "CLASS 1-E",
         image: "images/Janus-New.jpg", 
+        structureimages: [
+            "images/Janus-Elevator.jpg",
+            "images/JanusRenderRemade.png",
+            "images/Janus-SmallGap.jpg"
+            ],
         translations: {
             ru: {
                 title: "ЯНУС",
                 description: "Янус представляет собой бесконечное скопление помещений и галерей, напоминающих интерьеры торговых центров. Пол выложен белой плиткой, а гипсокартонные стены окрашены в пастельные тона: голубой, зелёный, розовый и белый (последний встречается чаще всего). Потолок состоит из белых плит типа «Армстронг», периодически прерывающихся люминесцентными лампами дневного света. Вдоль основных галерей расположены пустые помещения со стеклянными витринами. На большинстве стёкол нанесены объявления «Сдаётся в аренду!» с замазанным ниже номером телефона, по которому невозможно дозвониться. Изредка в галереях встречаются проходы с двустворчатыми дверями, ведущими в служебные коридоры без витрин. В этих коридорах можно обнаружить разрозненные предметы мебели, которые, предположительно, являются «дублированными» (см. Phen_0002). Под потолком Януса размещены белые громкоговорители, транслирующие неестественную музыку — от монотонного коричневого шума до искажённых попыток имитации классических симфоний XVIII-XIX веков. Здесь же встречаются таблички «Выход», которые на деле лишь уводят странников глубже в пространство, а также радиаторы отопления, стабильно поддерживающие температуру воздуха около +20 ℃ (+68 ℉). Точная площадь Януса неизвестна, однако по оценкам она составляет от 200 до 300 миллионов квадратных миль.",
                 tips: "Если вы оказались здесь в группе, то советуется не расходиться и всегда держаться вместе, ведь здесь очень просто заблудиться. Если вы встретите копии табличек экстренного выхода - не следуйте за ними. Они вас уведут лишь в более глубокие части Януса, играясь с вашим желанием покинуть его. Вместо этого, сохраняя спокойствие, просто идите. Рано или поздно, вы сможете найти Пространственный Шов (см. Phen_0003) между Янусом и Этернитасом. Вы также можете воспользоваться дверьми Януса в тёмных комнатах. Рано или поздно, вы войдёте в Янус-А. Если-же вы попытаетесь пролезть через потолок, то вы войдёте в Янус-Б.",
-                hazardClass: "Безжизненный."
+                biosphere: "Биосфера Януса включает в себя только животных, а именно редких Electrofagus Mimicus, известных также как просто «Электрофаги», и не менее редких экземпляров Observator Obscurus, обитающих в узких, тёмных щелях Януса. Кроме них, в Янусе очень редко люди находили других животных, которые переходили с одной Лиминали в другую через Пространственные швы (см. Phen_0003). Растения и грибы здесь отсутствуют из-за отсутствия растительной почвы.",
+                structures: "В список особых «Достопримечательностей» Януса входят несколько локаций. В их список входят такие места, как коридоры с «дублированными» лифтами (см. Phen_0002), которые не работают, комната в центре, у которой есть сооружение, похожее на фонтан и состоящее из серого мрамора, попытки воссоздать мебельные магазины, которые выглядят неправильно, проходы с надписями об аренде с замазанными номерами, и колоссальные комнаты с узкими проходами, у которых есть перила.",
+                hazardClass: "Обычно пустой, имеющий малое население животными организмами, не сильно опасными для человека. Имеются особые структуры. Выход и вход является простым."
             },
             en: {
                 title: "JANUS",
                 description: "Janus consists of an endless cluster of rooms and galleries resembling the interiors of shopping malls. The floor is laid with white tiles, while the drywall partitions are painted in pastel shades of blue, green, pink, and white—with white being the most prevalent. The ceiling is composed of white Armstrong tiles, periodically interrupted by fluorescent tube lights. Along the main galleries lie empty rooms with glass storefronts. Most of the windows bear 'For Lease!' signs with a smeared-out phone number underneath that cannot be dialed. Occasionally, double-door passages in the galleries lead into windowless service corridors. Within these corridors, scattered pieces of furniture can be found, which are presumed to be 'duplicated' (see Phen_0002). White loudspeakers mounted throughout Janus broadcast unnatural music, ranging from monotonous brown noise to distorted attempts at recreating 18th- or 19th-century classical symphonies. 'Exit' signs are also present, though in reality they only lead wanderers deeper into Janus, alongside radiators that steadily maintain the ambient temperature at around +20 ℃ (+68 ℉). The true size of Janus is unknown, though it is estimated to be roughly 200 to 300 million square miles.",
                 tips: "If you find yourself here as part of a group, it is advised that you stay together; it is very easy to get lost in this place. Should you come across replicas of emergency exit signs, do not follow them. They will only lead you deeper into the recesses of Janus, preying upon your desire to escape. Instead, remain calm and simply keep moving. Sooner or later, you may discover a Spatial Seam (see Phen_0003) between Janus and Eternitas. You may also make use of the doors found within the dark rooms of Janus. Eventually, you will enter Janus-A. If, however, you attempt to climb through the ceiling, you will enter Janus-B.",
-                hazardClass: "Lifeless."
+                biosphere: "The biosphere of Janus consists exclusively of animals—specifically, the rare *Electrofagus Mimicus* (commonly known as «Electrophages») and the equally rare *Observator Obscurus*, which inhabit the narrow, dark crevices of Janus. Beyond these, humans have very occasionally encountered other animals on Janus that migrated from one Liminality to another via Spatial Seams (see Phen_0003). Plants and fungi are absent here, owing to the lack of soil capable of supporting vegetation.",
+                structures: "Janus’s list of notable «attractions» includes several locations. These consist of areas such as corridors featuring duplicated elevators (see Phen_0002) that are non-functional; a central room containing a fountain-like structure made of gray marble; attempts to recreate furniture stores that appear «off» or incorrect; passageways with «for rent» signs where the phone numbers have been obscured; and colossal rooms containing narrow walkways equipped with railings.",
+                hazardClass: "Usually empty, with a sparse population of animal organisms that pose no significant danger to humans. There are specific structures present. Entry and exit are straightforward."
             }
         }
     },
           {
     id: "LIM_0001-A",
     type: "satellite",
-    hazard: "CLASS 1-E",
-    image: "images/Janus-A.webp",
+    hazard: "CLASS 3-E",
+    image: "images/Janus-A-New.png",
+    structureimages: [
+     "images/JanusAB-Bridge.jpg"
+    ],
     translations: {
     ru: {
         title: "ЯНУС-А",
-        description: "Янус-А почти-что ничем не отличается от основной Лиминали архитектурно. Этот Спутник, однако, имеет лишь одно отличие: он выглядит потрёпанным и большая часть света там практически не работает. Там есть совсем небольшой гул, который всё равно можно не всегда услышать. Обои порой бывают ободраны, обнажая деревянные, как будто картонные стены. Музыка здесь искажена ещё сильнее: порой её нельзя отличить от простого шума, который исходит от телевизора. Здесь отсутствуют искажённые объекты, которые присутствуют на Янусе (основной Лиминали). Также тут есть несколько видов живых организмов. В список местных обитателей входят представители рода Aspergillus, Отчаявшиеся, а также Homo Desperans и Electrofagus mimicus. Электрофаги здесь имеют очень низкую популяцию из-за критически-низкого количества освещения. Из-за этого, оставшиеся Электрофаги отчаянно пытаются выжить и воюют за самое близкое место к лампе. Если человек или какой-либо другой живой организм попытается вытащить Электрофага, то он ударит током это существо через волосинки. Один такой удар составляет примерно 120 вольт. Отчаявшиеся, обычно, бродят здесь по-одиночке и, из-за голода, при встрече с другим живым организмом, пытаются его съесть, однако это не всегда удаётся им.",
-        tips: "Постарайтесь избегать контакта с Организмами, особенно с Электрофагами. Тут есть два(2) основных выхода: металлическая дверь и место с большим количеством света. Первое ведёит к мосту длинной в 80 км, по болкам которого будет стекло. Второй-же возвращает вас в основную часть Януса.",
-        hazardClass: "Агрессивная окружающая среда"
+        description: "Янус-А почти что является идеальной копией Януса, своей основной Лиминали, но имеет лишь одно отличие: он выглядит потрёпанным и большая часть света и радиаторов не работают, из-за чего данный спутник является тёмным и имеет температуру, которая колебается в районе от 0℃ (+32℉) до -10℃ (+14℉). Там есть совсем небольшой гул, который всё равно можно не всегда услышать. Штукатурка на стенах порой свисает, обнажая трубы и решётки. Колонки и громкоговорители здесь полностью сломаны: от них исходит тихий коричневый шум, который нельзя подавить. Феномен «Дублирования» (см. Phen_0002) почти не подействовал на сектор, из-за чего здесь очень редко можно найти куски мебели. И если вы их найдёте, то вы заметите, что заметные части у них отсутствуют, как будто кто-то или что-то просто «забыло» об этом.",
+        biosphere: "Флора здесь также отсутствует как и в Янусе по причине малого количества света, а также отсутствия растительной почвы. Однако, здесь также есть и фауна, которая гораздо более обширная, чем в основном Янусе и включает в себя больше видов. Из-за малого количества света Observator Obscurus стали доминирующим видом животных в Янусе-А. Их часто можно найти в темноте, где они бродят и наблюдают за происходящим, пока на них не посмотрят в ответ. Популяция Электрофагов сильно уменьшилась из-за мелкого количества света. В таких условиях они начинают отчаянно искать рабочие лампы. Если группа таких существ найдёт лампу, то они начнут битву на выживание за местечко около неё, за проживание в этом месте и спокойную, по большей части, жизнь. Также здесь нередко бродят Homo Desperans: гнилые падальщики, которые являются последствием отчаянья (см. Phen_0008). Они нападают на всё, что движется, чтобы выжить. Из-за таких нападений остаются лужи крови и трупы существ с глубокими ранами и укусами, а также мелкие создания с вытянутой головой и венистой кожей, которых часто находят мёртвыми.",
+        structures: "В Янусе-А есть одна, уникальная структура. Эта структура представляет из себя коридор или же мост, который, согласно табличке у входа в него, должен был вести в «Подсобные помещения». Предполагается, что этими подсобными помещениями является Янус-Б (см. Lim_0001-B). Перед мостом находится металлическая дверь. Сам коридор имеет белые, кирпичные стены, бетонный пол и потолок. По левой стороне расположены прямоугольные лампы. После отметки в 5 километров идёт чёрная пустота. Эта чёрная пустота - сам космос, и это причина низкого содержания воздуха в данной структуре.",
+        tips: "Постарайтесь избегать контакта с Организмами, особенно с Электрофагами и Отчаявшимися. Чтобы выйти - пойдите к близжайшей комнате, в которой много света. Это вход в основной Янус.",
+        hazardClass: "Малое количество света, имеется средняя популяция агрессивных зверей. Отсутствуют структуры. Выход и вход считается простым."
     },
     en: {
         title: "JANUS-A",
-        description: "Janus-A is almost identical to the main Liminality in architecture. This satellite, however, has one key difference: it appears worn-down, and most of the lighting is effectively non-functional. There is a faint, persistent hum—though it is not always audible. In places, the wallpaper is torn away, revealing walls made of wood that resembles cardboard. The music here is even more distorted; at times, it is indistinguishable from the static noise emitted by a television. Unlike the primary Janus (the main Liminality), this version lacks distorted objects. It is also home to several types of living organisms. Local inhabitants include members of the genus *Aspergillus*, the Desperate, as well as *Homo desperans* and *Electrofagus mimicus*. The *Electrofagus* population here is very small due to the critically low levels of light; consequently, the remaining individuals struggle desperately to survive, competing for the spots closest to the lamps. If a human or any other living organism attempts to remove an *Electrofagus*, it will deliver an electric shock through its hair-like filaments—a jolt of approximately 120 volts. The Desperate typically wander alone; driven by hunger, they will attempt to consume any other living organism they encounter, though they do not always succeed.",
-        tips: "Try to avoid contact with Organisms, especially Electrophages. There are two (2) main exits here: a metal door and an area with a great deal of light. The first leads to an 80 km-long bridge, flanked on both sides by glass. The second takes you back to the main section of Janus.",
-        hazardClass: "Hostile enviorment"
+        description: "Janus-A is nearly an exact replica of Janus—its primary Liminali—with one key difference: it appears worn-down, and most of its lights and radiators are non-functional. As a result, the satellite is dark, with temperatures fluctuating between 0°C (+32°F) and -10°C (+14°F). A faint, barely audible hum persists throughout the space. Plaster peels from the walls, exposing pipes and grilles. The speakers and public address systems are completely broken, emitting a low-level brown noise that cannot be silenced. The Duplication phenomenon (see Phen_0002) has had almost no effect on this sector, making pieces of furniture extremely rare. When they are found, they appear incomplete—as if someone or something simply «forgot» to include certain parts.",
+        biosphere: "Flora is absent here, just as it is on Janus, due to the scarcity of light and the lack of soil capable of supporting plant life. However, there is a fauna—one far more extensive and diverse than that found on the main Janus. Given the low light levels, *Observator Obscurus* have become the dominant animal species on Janus-A. They are frequently encountered in the darkness, where they roam and observe their surroundings—until, that is, someone looks back at them. The population of *Electrophagi* has dwindled significantly due to the lack of light; in such conditions, they desperately seek out functional lamps. Should a group of these creatures discover a lamp, a battle for survival ensues—a struggle to secure a spot nearby, a place to dwell, and a relatively peaceful existence. Also roaming these parts are *Homo Desperans*—wretched scavengers born of pure desperation (see Phen_0008). To survive, they attack anything that moves. These encounters leave behind pools of blood and the corpses of creatures bearing deep wounds and bite marks, as well as the remains of small, elongated-headed beings with veiny skin—creatures frequently found dead in this environment.",
+        structures: "In Janus-A, there is a unique structure. It consists of a corridor—or bridge—which, according to a sign at its entrance, was intended to lead to «Utility Areas». It is believed that these utility areas correspond to Janus-B (see Lim_0001-B). A metal door stands before the bridge. The corridor itself features white brick walls, with a concrete floor and ceiling. Rectangular light fixtures are positioned along the left side. Beyond the 5-kilometer mark, there lies a black void. This void is outer space itself, which accounts for the low air content within this structure.",
+        tips: "Try to avoid contact with Organisms, especially Electrophages and the Desperate. To exit, head toward the nearest room that is well-lit. That is the entrance to the main Janus.",
+        hazardClass: "Low light levels; a moderate population of aggressive beasts is present. There are no structures. Entry and exit are straightforward."
         }
     }
 },
@@ -128,78 +148,103 @@ const backroomsDatabase = [
     type: "satellite",
     hazard: "CLASS 0",
     image: "images/Janus-B.jpg",
+    structureImages: [
+    ],
     translations: {
     ru: {
         title: "ЯНУС-Б",
-        description: "Янус-Б представляет собой довольно небольшую структуру, которая сильно напоминает подсобные помещения торговых точек. Здесь есть белые стены, обклеенные штукатуркой, коричневый, сухой ковёр, а также такие-же потолки с такими-же гудящими лампами, как и на основной Лиминали. Размер данного спутника определяется в 120000 кв. миль, что делает его очень мелким по-сравнению с Янусом или Янусом-А. Здесь отсутствует какая-либо мебель или двери. На одной части Януса-Б есть открытый проход, который должен был вести к мосту между Янусом-А и Янусом-Б. Однако, сейчас там ничего не видно и есть проход в Этернитас.",
-        tips: "Вы можете вернуться обратно в Янус через металлическую дверь. Также вы можете воспользоваться Выходом в Этернитас.",
-        hazardClass: "Безжизненный."
+        description: "Янус-Б представляет собой довольно небольшую структуру, которая сильно напоминает подсобные помещения торговых точек. Здесь есть белые стены, обклеенные штукатуркой, коричневый, сухой ковёр, а также такие-же потолки с такими-же гудящими лампами, как и на основной Лиминали. Размер данного спутника определяется в 310 798.57 км², что делает его очень мелким по-сравнению с Янусом или Янусом-А. Здесь отсутствует какая-либо мебель или двери. На одной части Януса-Б есть открытый проход, который должен был вести к мосту между Янусом-А и Янусом-Б. Однако, сейчас там ничего не видно и есть проход в Этернитас.",
+        biosphere: "Биосфера в этой Лиминали полностью отсутствует, и из-за этого спутник считается полностью стерильным.",
+        structures: "Отсутствуют.",
+        tips: "Вы можете вернуться обратно в Янус через металлическую дверь. Также вы можете воспользоваться Выходом в Этернитас, который также находится за металлической дверью.",
+        hazardClass: "Полностью безжизненный. Безопасный. Вход и выход считается простым"
     },
     en: {
         title: "JANUS-B",
         description: "Janus-B is a rather small structure that strongly resembles the back rooms of retail outlets. There are white walls covered with plaster, a brown, dry carpet, as well as the same ceilings with the same humming lamps as on the main Liminali. The size of this satellite is determined to be 120,000 square meters. miles, which makes it very small compared to Janus or Janus-A. There is no furniture or doors here. On one part of Janus-B there is an open passage that would lead to a bridge between Janus-A and Janus-B. However, now nothing is visible there and there is a passage to Eternitas.",
-        tips: "You can return to Janus trough a metal door. You can also use the exit to Eternitas",
-        hazardClass: "Lifeless."
+        biosphere: "The biosphere is completely absent in this Liminality, and for this reason, the satellite is considered entirely sterile.",
+        structures: "None.",
+        tips: "You can return to Janus trough a metal door. You can also use the exit to Eternitas, whitch is also accessed through a metal door.",
+        hazardClass: "Completely lifeless. Safe. Entry and exit are straightforward."
+        }
+    }
+},
+      {
+    id: "LIM_0001-C",
+    type: "satellite",
+    hazard: "CLASS PENDING",
+    image: "images/Janus-C.jpg",
+    structureImages: [
+    ],
+    translations: {
+    ru: {
+        title: "ЯНУС-В",
+        description: "На данный момент известно, что Янус-В является копией своей основной Лиминали, однако в нём присутствует красное освещение. Здесь отсутствуют колонки и громкоговорители, а также мебель. Во время нахождения в пределах Януса-В, у странников возникала сильная тревога, которая в некоторых случаях переростала в отчаянье (см. Phen_0008), из-за чего заходить туда запрещено. Сам Янус-В имеет коридорную структуру и предполагается, что он является «контуром» Януса.",
+        biosphere: "Из-за недавнего обнаружения спутника и крайне слабой связи достоверных данных о местной биосфере недостаточно. На данный момент устойчивых популяций животных, растений или грибов в секторе не зафиксировано.",
+        structures: "Отсутствуют.",
+        tips: "Если вы шли по Янусу и завернув за угол оказались в комнате с красным светом, то вам советуется сохранять спокойствие и искать близжайшие Пространственные швы, если таковые найдутся. После выхода рекоммендуется сообщить НИЗФА через терминалы о вашем прибывании в Янусе-В.",
+        hazardClass: "На данный момент считается безжизненным. Неизвестно наличие флоры или фауны. Вход считается простым, а выход почти невозможным. Есть психологическое влияние. Не изучен до конца."
+    },
+    en: {
+        title: "JANUS-C",
+        description: "It is currently known that Janus-С is a replica of its primary Liminality, though it is characterized by red lighting. There is no furniture, nor are there any speakers or sound systems present. Wanderers who have entered Janus-C have reported experiencing intense anxiety—which, in some instances, escalated into despair (see Phen_0008)—leading to a prohibition on entry. Janus-C itself consists of a series of corridors and is hypothesized to serve as a «circuit» for Janus.",
+        biosphere: "Due to the recent discovery of the satellite and extremely weak communications, there is insufficient reliable data regarding the local biosphere. At present, no stable populations of animals, plants, or fungi have been recorded in the sector.",
+        structures: "None.",
+        tips: "If you are walking through Janus and, upon turning a corner, find yourself in a room bathed in red light, it is advised that you remain calm and look for any nearby Spatial Seams, should any exist. Once you have exited, it is recommended that you notify NESBFA via the terminals regarding your time spent in Janus-C.",
+        hazardClass: "Currently considered lifeless. The presence of any flora or fauna is unknown. Entry is considered easy, while exit is almost impossible. It exerts a psychological influence. It has not been fully explored."
         }
     }
 },
     {
         id: "LIM_0002",
         type: "liminalityM",
-        hazard: "CLASS 3-G",
+        hazard: "CLASS 3-EG",
         image: "images/Agnosophobia.webp", 
+        structureImages: [
+            "images/Eternitas-A.webp"
+            ],
         translations: {
             ru: {
                 title: "ЭТЕРНИТАС",
                 description: "Этернитас несильно отличается от Януса в плане ландшафта, однако тут есть отличия в интерьере, а также в том факте, что здесь присутствует неэвклидова геометрия (см. Глоссарий). В интерьере присутствуют бетонные стены, большая часть у которых покрашена в синий, а верхняя (оставшаяся), покрашена в чистый белый цвет. Пол серый и выглядит грязным. Потолок является таким-же, как и верхняя часть стены. На потолке можно найти керосиновые лампы, которые постоянно сгорают, из-за чего эта Лиминаль погружается во тьму. Но, что важно знать. это не вечно. Во время изменения ландшафта из-за неэвклидовой геометрии, лампы обязательно восстанавиваются и имеют полный запас керосина, который-же в свою очередь начинает сразу сгорать. Также, в отличии от Януса, здесь присутствуют лестницы и нормальные двери, но отсутствует мебель, гудение ламп, а также искажённая музыка. Лестницы ведут либо вверх, либо вниз. Эти-же лестницы могут упираться и в стену из-за нестабильности Лиминали. Двери находятся по бокам коридоров, и то редко. За дверьми всегда будет стена, которая будет либо стеной другого коридора, либо-же стеной, состоящей из красного кирпича, склееного и неразрушимого. Если зайти здесь слишком далеко, то рано или поздно, вы заметите, как Этернитас пересекается с другими Лиминалями, вроде Януса или Вевоиса (см. Вевоис в к. Основные Лиминали). С помощью этих Пространственных швов, кстати, можно попасть в другие лиминали.",
-                tips: "Если вы сюда попали, то вы можете начать искать Пространственные швы, которые могут привести вас в другие Лиминали. В списке таких Лиминалей есть Янус, Янус-А и Янус-Б, Вевоис, Дит, Консус-А, Консус-Б и Консус-В, а также Мендациус (там швы видны только вне иллюзии)(см. всё сказанное рание в категориях «Основные Лиминали» и «Спутники».)",
-                hazardClass: "Нелинейная геометрия"
+                biosphere: "Из-за неевклидовой, постоянно перестраивающейся геометрии и отсутствия электросетей (освещение обеспечивают лишь сгорающие керосиновые лампы) биосфера Этернитаса сформирована из видов, способных ориентироваться в меняющемся лабиринте. В тёмных тупиках за фальшивыми дверями и под лестницами обитают Observator Obscurus, которые бродят по тёмным комнатам и «Уплывают» при виде первой загоревшейся лампы. Кроме них, здесь также есть несколько ветвей эволюционировавших земных животных (см. Глоссарий/Шкалу эволюции НИЗФА): неприхотливые всеядные грызуны с гипертрофированными вибриссами (возможные дальние родственники мышей и хомяков), сумеречные зайцеобразные с крупными ушами, имеющие склонность к каннибализму, и мелкие гибкие хищники семейства куньих (хорьки, куницы, росомахи), охотящиеся на них в полумраке. Кроме того, через частые Пространственные швы на окраинах сектора сюда забредают случайные животные из соседних Лиминалей, например, экземпляры Caecus Contrahens, которые какое-то время живут в Этернитасе, после чего мигрируют в другие Лиминали через те-же Пространственные швы. Высшие растения отсутствуют из-за нехватки почвы и света, но в сырых углах грязного пола встречаются скудные очаги плесени рода Aspergillus.",
+                structures: "На территории Этернитаса встречается уникальный изолированный объект - «Lim_0002-RM-1» (ранее классифицировавшийся как отдельный спутник). Внешне и внутренне он выглядит как обычный двухэтажный американский дом с бежевыми обоями, деревянным полом, светящимися лампами на потолке и окнами, за которыми вплотную стоят стены самого Этернитаса. На первом этаже расположены прихожая с искажённой мебелью и дверью, ведущей прямо в стену, гостиная со старым телевизором, колонками и ковром, ванная, так называемая «Пустая комната» и тесная кухня. На втором этаже находятся туалет и спальня с кроватью и шкафом с одеждой. Еда на кухне способна регенерироваться, однако на вкус она напоминает бетон. Главная аномалия этой структуры - полная изоляция: внутри единовременно может находиться только один человек, оставаясь там сколь угодно долго (известных способов покинуть объект после входа не зафиксировано).",                
+                tips: "Если вы сюда попали, то вы можете начать искать Пространственные швы, которые могут привести вас в другие Лиминали. В списке таких Лиминалей есть Янус, Янус-А и Янус-Б (Также есть и вход в Янус-В, но входить туда не рекомендуется), Вевоис, Дит, Консус-А, Консус-Б и Консус-В (Не советуется из-за антисанитарии и опасности), а также Мендациус (там швы видны только вне иллюзии). (см. всё сказанное рание в категориях «Основные Лиминали» и «Спутники».)",
+                hazardClass: "Имеет агрессивную фауну, неэвклидову геометрию. Небезопасен. Выход и вход считается простым."
             },
             en: {
                 title: "ETERNITAS",
                 description: "Eternitas is not very different from Janus in terms of landscape, but there are differences in the interior, as well as the fact that there is non-Euclidean geometry (see Glossary). The interior contains concrete walls, most of which are painted blue, and the top (remaining) is painted pure white. The floor is gray and looks dirty. The ceiling is the same as the top of the wall. Kerosene lamps can be found on the ceiling, which constantly burn out, causing this Liminal to plunge into darkness. But what is important to know. it doesn't last forever. When the landscape changes due to non-Euclidean geometry, the lamps are necessarily restored and have a full supply of kerosene, which in turn begins to burn out immediately. Also, unlike Janus, there are stairs and normal doors, but there is no furniture, humming lamps, or distorted music. Stairs lead either up or down. These same stairs can also run into a wall due to the instability of this Liminality. Doors are located on the sides of corridors, and even then rarely. Behind the doors there will always be a wall, which will either be the wall of another corridor, or a wall consisting of red brick, glued and indestructible. If you go too far here, sooner or later you will notice how Eternitas intersects with other Liminalities, like Janus or Vejovis (see Vejovis in The Main Liminalities). With the help of these Spatial seams, by the way, you can get into other liminalities.",
-                tips: "If you have ended up here, you can start searching for the Spacial Seams, that can lead you to the other Liminalities. The list of these Liminalities includes Janus, Janus-A and Janus-B, Vejovis, Dis, Consus-A, Consus-B and Consus-C, and also Mendacius (the seams in there are only visible without the illusion). (see all said before in categories «The Main Liminalities» & «Satellites».",
-                hazardClass: "Non-linear geometry"
+                biosphere: "Due to a non-Euclidean geometry that is constantly shifting, and the total absence of an electrical grid—illumination is provided solely by burning kerosene lamps—the biosphere of Eternitas is composed of species capable of navigating this ever-changing labyrinth. In dark dead-ends, behind false doors, and beneath staircases, dwell the *Observator Obscurus*; these creatures roam the dim rooms but «drift away» the moment a lamp is lit. Also present are several lineages of evolved Earth animals (see the Glossary/NESBFA Evolutionary Scale): hardy, omnivorous rodents with hypertrophied vibrissae (possibly distant relatives of mice and hamsters); crepuscular lagomorphs with large ears that exhibit cannibalistic tendencies; and small, agile mustelids (such as ferrets, martens, or wolverines) that hunt them in the semi-darkness. Furthermore, through frequent Spatial seams along the sector's periphery, animals from adjacent Liminalities occasionally wander in—such as specimens of *Caecus Contrahens*—which reside in Eternitas for a time before migrating onward to other Liminalities via those same Spatial seams. Higher plants are absent due to a lack of soil and light; however, in the damp corners of the grimy floor, one can find sparse patches of mold belonging to the genus *Aspergillus*.",
+                structures: "Within the territory of Eternitas lies a unique, isolated object known as the «Lim_0002-RM-1» (previously classified as a separate satellite). Both its exterior and interior resemble a typical two-story American-style house, featuring beige wallpaper, wooden floors, glowing ceiling lights, and windows that look out directly onto the walls of Eternitas itself. The ground floor contains an entryway with distorted furniture and a door that leads straight into a wall; a living room furnished with an old television, speakers, and a carpet; a bathroom; a space known as the «Empty Room»; and a cramped kitchen. On the second floor, there is a restroom and a bedroom, which holds a bed and a wardrobe containing clothing. The food in the kitchen regenerates, though it tastes like concrete. The primary anomaly of this structure is its total isolation: only one person can be inside at any given time, and they may remain there indefinitely (no known method for exiting the object once one has entered has ever been documented).",
+                tips: "If you have arrived here, you can begin searching for Spatial Seams, which may lead you to other Liminalities. This list of Liminalities includes Janus, Janus-A, and Janus-B (there is also an entrance to Janus-C, though entering it is not recommended), Vevois, Dis, Consus-A, Consus-B, and Consus-C (not advised, due to unsanitary conditions and inherent dangers), as well as Mendacius (where the seams are visible only outside of the illusion). (See the information provided earlier under the categories «The Main Liminalities» and «Satellites».)",                
+                hazardClass: "Features aggressive fauna and non-Euclidean geometry. Unsafe. Entry and exit are considered straightforward."
             }
         }
     },
-              {
-    id: "LIM_0002-A",
-    type: "satellite",
-    hazard: "CLASS 0",
-    image: "images/Eternitas-A.webp",
-    translations: {
-    ru: {
-        title: "ЭТЕРНИТАС-А",
-        description: "Этернитас-А относится к категории Спутников только потому, что он находится на территории его основной Лиминали. Сам же этот «Осколок» выглядит как самый обычный двухэтажный американский дом с бежевыми обоями, деревнным полом, потолком, на котором горят лампы. Тут есть окна и дверь наружу. За ними находятся стены Этернитаса. На первом этаже есть прихожая, гостиная, ванная, кухня и, так-называемая, «Пустая комната». В прихожей присутствует искажённая мебель, к которой тут относится вешалка и полки снизу. Там-же есть и дверь в стену. В гостиной есть стол, тумбы с прямоэкранным телевизором, по обоим сторонам которого расположены колонки. Под столом расположен ковёр. В гостиной также есть лестница на второй этаж, на котором есть только спальня и туалет. Кухня достаточно мелкая, но в ней есть еда, которая, на удивление, способна регенерироваться. По словам дегустаторов, еда ощущается на вкус как бетон. Ванная занимает мало места. Как и туалет. Спальня имеет большую кровать, тумбочку и шкаф. В шкафу весит одежда. Главная особенность этого осколка - полная изоляция. В этом осколке может быть только один человек, и этот-же человек может оставаться здесь на столько, насколько он захочет.",
-        tips: "Отсюда нет известного способа выхода.",
-        hazardClass: "Пустой"
-    },
-    en: {
-        title: "ETERNITAS-A",
-        description: "Eternitas-A is classified as a «Satellite» solely because it is located within the territory of its primary Liminality. This «Fragment» itself resembles an ordinary, two-story American-style house, featuring beige wallpaper, wooden flooring, and ceilings equipped with electric lights. It includes windows and an exterior door; beyond them lie the walls of Eternitas. The ground floor contains an entryway, a living room, a bathroom, a kitchen, and a so-called «Empty Room.» The entryway features distorted furniture, including a coat rack and shelving units at the base; there is also a door set directly into the wall. The living room is furnished with a table and stands holding a flat-screen television, flanked by speakers. A rug lies beneath the table. A staircase leads from the living room to the second floor, which consists only of a bedroom and a toilet. The kitchen is quite small, yet it contains food that—surprisingly—is capable of regenerating. According to those who have sampled it, the food tastes like concrete. Both the bathroom and the toilet occupy very little space. The bedroom contains a large bed, a nightstand, and a wardrobe, inside of which clothes are hanging. The defining characteristic of this Fragment is its complete isolation: it can accommodate only one person at a time, and that individual may remain there for as long as they wish.",
-        tips: "You can't leave.",
-        hazardClass: "Hollow"
-        }
-    }
-},
     {
         id: "LIM_0003",
         type: "liminalityM",
         hazard: "CLASS 2-E",
         image: "images/Vevosis.jpg", 
+        structureImages: [
+        ],
         translations: {
             ru: {
                 title: "ВЕВОИС",
-                description: "Вевоис очень похож на Этернитас, но у этих двух есть одно ключевое отличие. В отличии от Эетернитаса, Вевоис имеет эвклидову геометрию, из-за чего ориентироваться по нему гораздо проще, чем по Этернитасу. Кроме того, тут также присутствует люминесцентные лампы длиной в 3 метра у стен, которые издают тихий гул. Сверху полно труб, по которым идут разные газообразные вещества: от кислорода до амиака. Двери здесь состоят из металла и ведут в другие коридоры, которые, иногда, могут иметь трубы на стенах, перед которыми всегда будут решётки и балки из металла. Из-за них эти коридоры становятся меньше чем обычные коридоры. Также, в отличии от Януса и Этернитаса, здесь присутствуют коренные жители, коими являются виды Caecus Contrahens и Mus Aeger. Слепцов можно заметить в узких местах, иногда скользящих по пространству Вевоиса. Крысы держатся в стайках и живут в щелях, которых можно найти в стенах. Они здесь являются падальщиками и едят остатки, найденные в пределах Лиминали. Слепцы охотятся на крыс и проходящих мимо людей, нападая в узких коридорах, вентиляциях. По-мимо всего сказанного ранее, здесь присутствует мелкое количество воды, образованной ввиде луж в результате возможных химических реакций.",
-                tips: "Если вы оказались в Вевоисе, то рекомендуется избегать узких и тёмных мест, в которых могут обитать «Серости». Следуйте за светом и редкими табличками. Если вы пойдёте за ними, то рано или поздно вы дойдёте до лифта с шестью кнопками этажей.",
-                hazardClass: "Высокая температура, агрессивная окружающая среда"
+                description: "Вевоис представляет из себя скопление бетонных комнат и коридоров, относительно похожих на те, что можно найти в Этернитасе. В коридорах есть бетонные пол и стены, а также потолок, полностью покрытый трубами. Стены имеют белый окрас с квадратными участками, окрашенными в бежевый цвет. Коридоры имеют высоту в 4 метра и могут длиться бесконечно, имея проходы в другие комнаты и коридоры. Изредка в пределах Вевоиса можно найти трещины в стенах, которые имеют щели, некоторые из которых можно считать пещерами. В коридорах также можно найти двери, таблички и лифты. Двери состоят из различных металлов, в основном, из железа и аллюминия. Такие двери идут либо в другие коридоры, либо-же в разные типы комнат. Например, вы можете войти в комнату, похожую на зал конференции, или-же на комнату, которая похожа на комнату управления процессами атомных электростанций, а можете вообще упереться в кирпичную стену. В лифты можно войти, но вот только они просто закроют дверь и вы не сможете выйти до тех пор, пока вам не откроют выход снаружи. Интерьер лифта описывают как старый и ржавый, с тусклой лампой в центре потолка. У входа в лифт есть шесть кнопок, на которых написаны буквы R, Y, J, A, M, I и Z. Какого-то смысла в этих кнопках нет, и они никуда не ведут. На табличках нарисованыт стрелочки и написано про «ВЫХОД», но на деле-же эти таблички не имеют смысла и просто ведут странников и некоторые организмы в заблуждение. Если говорить про трубы в коридорах, то можно подметить, что они тоже состоят из примерно тех-же металлов, что и двери. По трубам идёт оксид азота, а при вскрытии он становится азотной кислотой, способной разъедать стальные решётки и трубы. Известно, что все трубы, с помощью отводных коллекторов, ведут в центр Дита, где азот выходит наружу и перенаправляется в машины, из-за чего азот всегда остаётся в избытке. Из-за экзотермического окисления аммиака на стыках труб температура воздуха остаётся стабильно повышенной, а на полу скапливаются неглубокие лужи конденсата.",
+                biosphere: "Вевоис известен своей локальной фауной, где главными хищниками являются Caecus Contrahens, именуемые странниками как «Серости» или «Слепцы». Они нередко скользят по стенам Вевоиса, но иногда их можно заметить бродящими. Их основными «гнёздами» являются те самые комнаты за дверьми, в которых есть много места. Там-же находятся и детёныши Caecus Contrahens, именуемые странниками как «Слепценята», которые, обычно, пассивны к странникам и просто ждут, когда их родители принесут добычу для их пропитания. Иногда их ещё можно встретить в щелях, из-за чего эти-же самые щели стоит проверять. Но слепцы не единственная причина проверки щелей. Есть ещё и Blatta Limitis вместе с Mus Aeger, Тараканы и Мыши соответственно. Мышей стоит опасаться из-за высокого риска подхватить заразу через укус, а тараканы могут быть раздражительными соседями в щелях. Наличие тараканов в щели означает, что там есть ещё кто-то кроме странника и него. И это плесень рода Aspergillus и Nitrosomonas, которыми тараканы и питаются в Вевоисе. Все эти организмы образуют пищевую цепь, лидером которой как раз-таки являются Caecus Contrahen. И есть те, кто не входит в эту цепь, а именно организмы рода Electrofagus. Electrofagus Mimicus, мигрировавшие с Януса или Дита могут сразу взять и встать в близжайшую дырку. И им за это ничего не будет, пока к ним не подойдёт экземпляр вида Caecus Contrahens, который активно начнёт пытаться вырвать добычу из стены и съесть. Однако, Электррофаг начнёт использовать свой защитный механизм, коим является удар тока в 120 вольт. Это предупреждающий удар, который используется существами вида Electrofagus Mimicus для отпугивания хищников. Eletrofagus Ermita будут просто поглащать тепло и ничего не делать, пока кто-то под ними не пройдёт. Посчитав прошедшего за активную угрозу, они упадут его с быстрой скоростью падения, тем самым раздавив прошедшего своим панцерем. После сдавливания электрофаги-отшельники поднимаются обратно и продолжают поглащать тепло. У электрофагов-отшельников довольно мелкая популяция из-за образа их жизни, а также из-за того факта, что это мигранты, как и их братья электрофаги.",
+                structures: "Отсутствуют.",
+                tips: "Если вы оказались в Вевоисе, то рекомендуется избегать узких и тёмных мест, в которых могут обитать «Серости», а если точнее их подростыши. Они тоже опасны. Следуйте за светом и не идите за табличками. Рано или поздно, вы найдёте Пространственный Шов (см. Phen_0003), по которому идут трубы Вевоиса в Дит. Это и есть выход отсюда. Однако, вы можете воспользоваться и выходом в Этернитас, к которому ведут всё те-же Пространственные швы.",
+                hazardClass: "Присутствуют агрессивные виды в фауне. Также есть высокая температура и газы. Опасно. Выход и вход считаются простыми"
             },
             en: {
                 title: "VEJOVIS",
-                description: "Vejovis bears a strong resemblance to Ethernitas, yet there is one key difference between the two. Unlike Ethernitas, Vejovis follows Euclidean geometry, making it significantly easier to navigate. The space is illuminated by 3-meter-long fluorescent lights on the walls that emit a faint, constant hum. Overhead, a network of pipes carries various gaseous substances—ranging from oxygen to ammonia. Metal doors lead into other corridors, some of which feature pipes along the walls, shielded by metal grilles and support beams; these obstructions make such corridors narrower than the standard ones. Furthermore, unlike Janus or Ethernitas, Vejovis is home to indigenous species: Caecus Contrahens and Mus Aeger. The «Dullers» can be spotted in narrow passages, occasionally gliding through the space. The rats gather in small packs and inhabit crevices within the walls; they act as scavengers, feeding on remnants found throughout Liminality. The «Dullers» hunt both the rats and any humans passing through, launching attacks in cramped corridors and ventilation shafts. Additionally, small amounts of water can be found here, appearing as puddles—the byproduct of various chemical reactions.",
-                tips: "If you find yourself in Vejovis, it is recommended that you avoid narrow, dark places where the «Dullers» might dwell. Follow the light and the occasional sign. If you follow them, you will eventually reach an elevator with six floor buttons.",
-                hazardClass: "High temperature, hostile enviorment"
+                description: "Vejovis consists of a network of concrete rooms and corridors, bearing a certain resemblance to those found in Eternitas. The corridors feature concrete floors and walls, with ceilings entirely covered in pipes. The walls are painted white, punctuated by square, beige-colored sections. Standing 4 meters high, these corridors can extend indefinitely, branching off into various other rooms and passageways. Occasionally, one may encounter cracks in the walls—gaps that sometimes open into cavernous spaces. The corridors also contain doors, signs, and elevators. The doors are crafted from various metals, primarily iron and aluminum, and lead either to other corridors or to a variety of distinct rooms. For instance, one might enter a space resembling a conference hall, a control room for a nuclear power plant, or simply find one’s path blocked by a brick wall. While it is possible to enter the elevators, the doors will close, trapping the occupant inside until someone from the outside opens them. The interior of an elevator is described as old and rusted, featuring a dim light in the center of the ceiling. Near the elevator entrance, there is a panel with six buttons labeled with the letters R, Y, J, A, M, I, and Z; these buttons serve no purpose and lead nowhere. The signs display arrows and the word «EXIT», but in reality, they are meaningless and serve only to mislead wanderers and certain organisms. As for the pipes lining the corridors, they are composed of the same types of metal as the doors. Nitrogen oxide flows through the pipes; upon exposure to the air, it turns into nitric acid, which is capable of corroding steel grates and piping. All the pipes, connected via branch manifolds, lead to the center of Dis: a Liminality where the nitrogen is vented and redirected into machinery—ensuring a constant surplus of the substance. Due to the exothermic oxidation of ammonia at the pipe joints, the ambient air temperature remains consistently elevated, and shallow pools of condensate collect on the floor.",
+                biosphere: "Vejovis is known for its local fauna, dominated by the apex predators *Caecus Contrahens*—referred to by wanderers as «Dullers» or «Blindmen». They are frequently seen gliding along the walls of Vejovis, though they are occasionally spotted roaming about. Their primary «nests» are the spacious rooms located behind doors; these areas also house the young of the species, known as «The Blindmen», which are generally passive toward wanderers, simply waiting for their parents to return with prey. These creatures can sometimes be found in crevices, making such gaps worth investigating—though the *Caecus Contrahens* are not the only reason to check them. One might also encounter *Blatta Limitis* (cockroaches) and *Mus Aeger* (mice). The mice pose a significant risk, as their bites can transmit infections, while the cockroaches can be troublesome inhabitants of these crevices. Their presence indicates the existence of something else: molds of the genera *Aspergillus* and *Nitrosomonas*, which serve as a food source for the cockroaches in Vejovis. Together, these organisms form a food chain, with *Caecus Contrahens* at the top. Outside of this chain are organisms of the genus *Electrofagus*. *Electrofagus Mimicus*—migrants from Janus or Dis may occasionally settle into a nearby crevice. They remain undisturbed until a *Caecus Contrahens* happens upon them, at which point the predator will aggressively attempt to tear its prey—the *Electrofagus*—out of the wall to consume it. However, an Electrophage will employ its defensive mechanism: a 120-volt electric shock. This serves as a warning, used by creatures of the species *Electrofagus mimicus* to deter predators. *Electrofagus ermita*, on the other hand, simply absorb heat and remain motionless until something passes beneath them. Perceiving the passerby as an active threat, they drop rapidly, crushing the target beneath their carapace. Once the crushing is complete, these «hermit» electrophages ascend back to their original position and resume absorbing heat. The population of hermit electrophages is quite small, both due to their lifestyle and the fact that they are migratory—much like their fellow electrophages.",
+                structures: "None.",
+                tips: "If you find yourself in Vejovis, it is best to avoid narrow, dark places—these are potential habitats for «Dullers» or, more specifically, their young. They're dangerous too. Follow the light, and do not follow the signs. Sooner or later, you will come across a Spatial Seam (see Phen_0003) along which the pipes of Vevois run toward Dit; this serves as an exit from this place. Alternatively, you may use an exit leading to Eternitas—which can also be reached via these same Spatial Seams."",
+                hazardClass: "The local fauna includes aggressive species. There are also high temperatures and gases. It is dangerous. Entry and exit are considered straightforward."
             }
         }
     },
@@ -207,99 +252,108 @@ const backroomsDatabase = [
         id: "LIM_0004",
         type: "liminalityM",
         hazard: "CLASS 4-EG",
-image: "images/Dith.jpg",
-translations: {
-ru: {
-    title: "ДИТ",
-    description: "Дит мало чем отличается от Вевоиса внешне, но он имеет свои отличия. Отличия заключаются в геометрии, воздухе, декоре и населении. Геометрия здесь аналогичная Этернитасу, т.е она является неэвклидовой. В воздухе преобладает углекислый газ, из-за чего дышать становится трудно. Углекислый газ преобладает здесь из-за окружения, а именно машин, печей, генераторов и т.п. Здесь, эти строения видели много газа, поглощая азот, которого уже практически нет. Это говорит о скором прекращении работоспособности данных строений, что поможет нормализовать среду обитания и сделать её пригодной для человека. Эту Лиминаль населяют Caecus Contrahens, Eremita Infrastructurae и Electrofagus mimicus. Слепцов можно заметить в узких местах, иногда скользящих по пространству Вевоиса. Крысы держатся в стайках и живут в щелях, которых можно найти в стенах. Они здесь являются падальщиками и едят остатки, найденные в пределах Лиминали. Слепцы охотятся на крыс и проходящих мимо людей, нападая в узких коридорах, вентиляциях. По-мимо всего сказанного ранее, здесь присутствует мелкое количество воды, образованной ввиде луж в результате возможных химических реакций.",
-    tips: "Ищите таблички выхода. Это единственное, что можно посоветовать вам, попав сюда.",
-    hazardClass: "Высокая температура, нелинейная геометрия и агрессивная окружающая среда"
-},
-en: {
-    title: "DIS",
-    description: "Outwardly, Dis does not differ much from Vejovis, yet it possesses its own distinct characteristics. These differences lie in its geometry, atmospheric composition, decor, and inhabitants. The geometry here is similar to that of Eternitas that is, it is non-Euclidean. The air is dominated by carbon dioxide, making it difficult to breathe. This high concentration of carbon dioxide is a result of the surrounding environment—specifically the presence of machines, furnaces, generators, and similar structures. These installations emit vast quantities of gas while consuming nitrogen, which has already been almost entirely depleted. This suggests that these structures will soon cease to function, which in turn will help normalize the environment and render it habitable for humans. This Liminality is inhabited by Caecus Contrahens, Eremita Infrastructurae, and Electrofagus mimicus. The Caecus Contrahens (Blindmen/Dullers) fulfill a role much like the one they play in Vejovis; here, however, they feed on Electrofagi—creatures frequently found clinging to the walls. The «Dullers» (as the Caecus Contrahens are sometimes called) ruthlessly tear them from the surfaces—ignoring electric shocks and resistance—and devour them, occasionally leaving scraps behind. The Eremita Infrastructurae (Hermits of the Infrastructure) hang from the ceiling, killing organisms that pass beneath them by crushing them under their own weight. The Electrofagues are the only entities here that do not consume animal matter; instead, they engage in a process akin to photosynthesis—though, unlike plants that draw energy from the sun, these creatures derive their energy from lamps and machinery.",
-    tips: "Find the emergency exit signs. That's the only advice that can be given to those who enter here.",
-    hazardClass: "High temperature, non-linear, hostile enviorment"
-}
-}
-},
-{
-id: "LIM_0005",
-type: "liminalityM",
-hazard: "CLASS 0",
-image: "images/Therminus.jpg",
-translations: {
-ru: {
-    title: "КОНСУС",
-    description: "В отличии от предыдущих Лиминалей, которые были лабиринтами с декором реальных мест, Консус является попыткой воссоздать офисное здание. Периметр здания равен примерно 160 метров, имеется пять (5) этажей. Пятый этаж, самый вверхний, выглядит самым похожим на офисное здание, и по продвижению вниз интерьер будет сильно искажаться до первого этажа. Первый этаж выглядит как простой набор комнат, разбросанный в хаотичном порядке. Почти все комнаты этажа пустые, однако в одной комнате присутствует фонтан и тёмный, прямоугольный проход, который является выходом отсюда. В почти каждой комнате Консуса присутствуют окна, из которых исходит яркий свет тёплого оттенка. Стены каждого этажа окрашены в белый цвет и состоят из бетона. Ковёр имеет разный цвет, в зависимости от этажа. Например, на пятом этаже присутствует серый ковёр, на четвёртом он становится бежевым, на третьем - зелёный, на втором - синий, а на первом - смесь серого и синего. Потолок везде состоит из плиток, идентичных плиткам Януса. На потолке в хаотичном порядке расположены отключенные люминесцентные лампы, иногда датчики пожара. Иногда можно встретить и кулеры с водой. Вода, найденная в Консусе, имеет вкус обычной воды, перемешанной с миндалём, и признана безопасной для употребления. В одной из комнат четвёртого этажа можно встретить принтер, а также там есть комната неподалёку, которая забита бумагой. На бумаге отсутствуют какие-либо изображения, но их можно сделать, если в принтер налить чернил. На втором этаже присутствует обильное количество табличек STOP, однако они поддались здесь такому-же искажению, как если бы они были бы на Янусе. Кроме них, на втором этаже есть и хаотично расположенные двери, провода, розовый бумбокс из ранних двухтысячных годов, а также в одной из комнат можно найти зеркала.",
-    tips: "Вы впринципе можете остаться здесь жить, но если вам хочется отсюда выйти, то попробуйте найти дыру в потолке или войдите в тёмный проём на первом этаже. Он ведёт в Мендациус. Однако есть и другие выходы, как например, выход в Консус-А на четвёртом этаже, или выход в Консус-Б, который находится над потолком. Или-же Консус-В, который находится внизу.",
-    hazardClass: "Обитаемый",
+        image: "images/Dith.jpg",
+           structureImages: [
+               "images/Dis-Core.jpg",  
+        ],
+        translations: {
+            ru: {
+                title: "ДИТ",
+                description: "Дит представляет собой раскалённый индустриальный лабиринт в красно-ржавых, иногда и ярко-оранжевых тонах, визуально перекликающийся с техническими отсеками Вевоиса, но отличающийся от него выраженной неевклидовой геометрией, аналогичной Этернитасу. Воздух здесь сильно перегрет и перенасыщен углекислым газом (CO₂), из-за чего дыхание без средств защиты быстро становится затруднительным. Причиной такой атмосферы служит беспрерывная работа множества промышленных установок, заполняющих сектор. Из-за высокой температуры и выхлопов на металлических поверхностях и полу периодически скапливается горячий технический конденсат, а пространство вокруг механизмов пронизано гулом работающих агрегатов и напряжением силовых линий. Основу архитектуры Дита составляют бесчисленные промышленные машины, плавильные и перерабатывающие печи, турбины и высоковольтные генераторы, соединённые запутанной сетью силовых кабелей и трубопроводов. Установки Дита работают в связке с соседним Вевоисом, поглощая поступающий оттуда по отводным коллекторам газообразный азот. Однако из-за колоссального износа агрегатов и частичного исчерпания локальных резервов работа многих установок становится нестабильной, что сопровождается выбросами углекислого газа, перегревом отсеков и локальными скачками напряжения.",
+                biosphere: "Здешняя биосфера имеет лишь три вида животных и полностью лишена растений. Этими видами являются Electrofagus Mimicus и Eletrofagus Ermita. Они питаются здешней энергией, теплом и светом. По краям у Пространственных швов (см. Phen_0003) проживают в коморках Caecus Contrahen, которые изредка выходят вглубь для добычи пищи.",
+                structures: "В геометрическом центре сектора расположен колоссальный магнито-плазменный реактор, преобразующий поступающий из Вевоиса (LIM_0003) азот и тепловую энергию печей в электричество для смежных отсеков гигаструктуры. Из-за критического износа контуров охлаждения реактор работает на грани перегрева: его разгерметизация грозит полным выгоранием центральных залов Дита, мощным электромагнитным импульсом, способным обесточить Вевоис, и последующей автоматической герметизацией всего сектора. Есть всего 3 вещи, что не позволяют реактору перегреться, а именно аналоговые датчики, которые изношены и часто дают неверные показатели, виды семейства Electrofagus, а в частности отшельники, которые поглащают тепло, и гуманоидные существа в дальнем уголке комнаты с реактором, которые изредка появляются за окном и что-то подправляют.",
+                tips: "Не входите в Дит без запаса воды и средств защиты органов дыхания от высокой концентрации углекислого газа и перегретого воздуха. Соблюдайте предельную осторожность рядом с открытой проводкой, распределительными щитками и «брошенными» деталями механизмов — за ними часто скрываются Electrofagus mimicus и Electrofagus ermita. Из-за неевклидовой геометрии запоминайте пройденный маршрут по маркировке магистральных коллекторов: следуя вдоль трубопроводов подачи азота в обратном направлении, можно выйти к техническим шлюзам в Вевоис (LIM_0003), а через Пространственные швы (см. Phen_0003) на окраинах сектора - Консус, Этернитас или Янус.",
+                hazardClass: "Присутствует высокая температура, мелкое наличие агрессивных организмов, неэвклидова геометрия, а также малая концентрация воздуха. Опасно. Выход и вход считаются простыми."
+            },
+            en: {
+                title: "DIS",
+                description: "Dis is a scorching industrial labyrinth, rendered in shades of rust-red and, at times, vivid orange. While its visual aesthetic echoes the technical sectors of Vejovis, it is distinguished by a pronounced non-Euclidean geometry, much like that found in Eternitas. The air here is intensely superheated and saturated with carbon dioxide (CO₂), making it difficult to breathe without protective equipment. This atmosphere is the result of the ceaseless operation of numerous industrial installations that fill the sector. Due to the extreme heat and exhaust, hot industrial condensate frequently accumulates on metal surfaces and the floor, while the space surrounding the machinery is permeated by the low, constant hum of active equipment and the crackling tension of power lines. The architecture of Dis is composed of countless industrial machines—smelting and processing furnaces, turbines, and high-voltage generators—all interconnected by a complex web of power cables and pipelines. The installations in Dis operate in tandem with those in neighboring Vevois, drawing in gaseous nitrogen supplied via a network of conduits. However, due to severe wear and tear on the equipment and the partial depletion of local resources, many of these systems have become unstable; this instability manifests as carbon dioxide leaks, the overheating of various compartments, and localized power surges.",
+                biosphere: "The local biosphere consists of only three animal species and is entirely devoid of plants. These species are *Electrofagus Mimicus* and *Electrofagus Ermita*; they subsist on the energy, heat, and light present in this environment. Near the edges, by the Spatial Seams (see Phen_0003), *Caecus Contrahen* reside in small chambers, occasionally venturing further inward in search of food.",
+                structures: "At the geometric center of the sector lies a colossal magneto-plasma reactor, which converts nitrogen—supplied from Vevois (LIM_0003)—and thermal energy from the furnaces into electricity for the adjacent compartments of the gigastructure. Due to critical wear on its cooling circuits, the reactor operates on the verge of overheating; a breach in its containment threatens to incinerate the central halls of Dis, trigger a powerful electromagnetic pulse capable of cutting power to Vevois, and initiate an automatic, total sealing of the entire sector. Only three factors prevent the reactor from overheating: analog sensors—which are worn out and frequently provide inaccurate readings—members of the *Electrofagus* family (specifically the «hermit» variety, which absorb heat), and humanoid beings located in a remote corner of the reactor chamber, who occasionally appear beyond a window to make adjustments.",
+                tips: "Do not enter Dit without a supply of water and respiratory protection against high concentrations of carbon dioxide and superheated air. Exercise extreme caution near exposed wiring, electrical distribution panels, and discarded machinery components—*Electrofagus mimicus* and *Electrofagus ermita* often hide behind them. Due to the non-Euclidean geometry, keep track of your route by noting the markings on the main conduits: by following the nitrogen supply pipelines in the reverse direction, you can reach the technical airlocks leading to Vevois (LIM_0003), or—via the 'Spatial Seams' (see Phen_0003) located on the fringes of the sector—access Consus, Eternitas, or Janus.",
+                hazardClass: "High temperatures, a small presence of aggressive organisms, non-Euclidean geometry, and a low concentration of air. Dangerous. Entry and exit are considered straightforward."
+                }   
+            }
     },
-    en: {
-    title: "CONSUS",
-    description: "Unlike the previous Liminalities, which were mazes styled after real places, Consus is an attempt to recreate an office building. The building's perimeter is approximately 160 meters, featuring five (5) floors. The fifth and highest floor looks the most like a normal office, but moving downward, the interior becomes heavily distorted until the first floor, which is a chaotic array of empty rooms. Almost all rooms are bare, but one room features a fountain and a dark, rectangular passage serving as the exit. Windows emitting bright, warm light are present in nearly every room. The walls are white concrete, and the carpet color changes by floor: grey on the 5th, beige on the 4th, green on the 3rd, blue on the 2nd, and a mix of grey and blue on the 1st. The tiled ceiling features deactivated fluorescent lights and fire detectors. Water coolers are scattered around; the water tastes like ordinary water mixed with almonds and is safe to drink. A printer sits on the 4th floor, and a nearby room is packed with blank paper. The 2nd floor contains distorted 'STOP' signs, misplaced doors, wires, a pink early-2000s boombox, and mirrors.",
-    tips: "You can technically stay here and live, but if you wish to leave, try to find a hole in the ceiling or enter the dark rectangular opening on the first floor. It leads to Mendacius. However, you can use the alternative exits, such as an exit to Consus-A on the fourth floor, or an exit to Consus-B that is beyond the ceiling. Or Consus-C below.",
-    hazardClass: "Habitable"
-    }
-}
-},
-          {
+    {
+        id: "LIM_0005",
+        type: "liminalityM",
+        hazard: "CLASS 0",
+        image: "images/Therminus.jpg",
+        structureImages: [
+               "images/Consus-A.jpg",
+               "images/Consus-B.jpg",
+               
+        ],
+        translations: {
+        ru: {
+            title: "КОНСУС",
+            description: "В отличии от предыдущих Лиминалей, которые были лабиринтами с декором реальных мест, Консус является попыткой воссоздать офисное здание. Периметр здания равен примерно 160 метров, имеется пять (5) этажей. Пятый этаж, самый вверхний, выглядит самым похожим на офисное здание, и по продвижению вниз интерьер будет сильно искажаться до первого этажа. Первый этаж выглядит как простой набор комнат, разбросанный в хаотичном порядке. Почти все комнаты этажа пустые, однако в одной комнате присутствует фонтан и тёмный, прямоугольный проход, который является выходом отсюда. В почти каждой комнате Консуса присутствуют окна, из которых исходит яркий свет тёплого оттенка. Стены каждого этажа окрашены в белый цвет и состоят из бетона. Ковёр имеет разный цвет, в зависимости от этажа. Например, на пятом этаже присутствует серый ковёр, на четвёртом он становится бежевым, на третьем - зелёный, на втором - синий, а на первом - смесь серого и синего. Потолок везде состоит из плиток, идентичных плиткам Януса. На потолке в хаотичном порядке расположены отключенные люминесцентные лампы, иногда датчики пожара. Иногда можно встретить и кулеры с водой. Вода, найденная в Консусе, имеет вкус обычной воды, перемешанной с миндалём, и признана безопасной для употребления. В одной из комнат четвёртого этажа можно встретить принтер, а также там есть комната неподалёку, которая забита бумагой. На бумаге отсутствуют какие-либо изображения, но их можно сделать, если в принтер налить чернил. На втором этаже присутствует обильное количество табличек STOP, однако они поддались здесь такому-же искажению, как если бы они были бы на Янусе. Кроме них, на втором этаже есть и хаотично расположенные двери, провода, розовый бумбокс из ранних двухтысячных годов. Все этажи связаны лестничной клеткой, идущей с пятого по первый этаж. На пролёте пятого этажа также есть лестница, которая является выходом из Консуса. Каждый этаж также оснащён санузлом, который становится всё длиннее и длиннее с каждым этажом вниз.",
+            biosphere: "Консус относится к обитаемым и относительно безопасным Лиминалям: агрессивные хищники вроде Слепцов здесь не встречаются. Локальная фауна представлена преимущественно эволюционировавшими земными синантропными видами (см. Шкалу эволюции НИЗФА): мелкими всеядными грызунами (хомяки, мыши, бурундуки и крысы), гнездящимися под ковровыми покрытиями и в пустотах за потолочной плиткой, а также колониями чешуйниц и пылевых насекомых, питающихся целлюлозой в бумажных завалах четвёртого этажа. Вокруг сырой чаши фонтана на первом этаже и у подтекающих кулеров формируются очаги влаголюбивых мхов и плесневых грибов.",
+            structures: "Каждый этаж имеет множество своих уникальных комнат. Пятый этаж имеет Конференц-зал, в котором есть синий свет, стол длиной в 20 метров, примерно 50 стульев, а также прожектор, на котором отображается презентация, содержимое которой написано на китайском. Если говорить кратко, то в презентации показан шизофазийный бред, в котором упоминается Отчаянье (см. Phen_0008), Отрицание (см. Phen_0012), некий «Глаз Бога», а также несуществующие даты и несуразица. В конце презентации на чёрном фоне белым текстом написано «找到他。直視他的眼睛。他會告訴你誰才是這裡的老大。», что в переводе с традиционного китайского означает «Найдите его. Посмотрите ему прямо в глаза. Он скажет вам, кто здесь главный.», что может что-то значить. Воссозданную копию презентации можно посмотреть <a href=\"https://docs.google.com/presentation/d/1VbFD4GQuKR7YR2OzBwazAxzycqjSQ-5xrtB0xRmTXjY/present?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #ff4d4d;\"тут</a>. На четвёртом этаже располагаются уже три структуры, а именно Кроссовая комната, Комната с чернилами и Кафетерий. Кроссовая комната имеет размер в примерно 10 на 30 метров, и внутри имеет множество серверов, у которых есть белые, запутанные провода. От таких серверов исходит тепло, и из-за этого у них могут находиться грызуны. Любые попытки обрезать сервера были провальны, не только из-за крыс и бурундуков, но и из-за того факта, что их материю нельзя изменить: если попытаться обрезать провода, кусачки просто сломаются, или если толкнуть сервер со всей силы, то он не упадёт и не загориться. Комната с чернилами является простой комнатой Консуса, в которой есть полно принтеров с чернилами. В чернилах полно бумаг, текст которых написан на традиционном китайском или иврите, и при переводе просто является набором слов без смысла. В кафетерии есть бежевые и бардовые стены, плиточный пол и потолок, а также куча столиков, сидушек и картин. Картины меняются каждый час. Все картины выглядят неестественно, как например, у портрета может заплыть лицо, или-же может отсутствовать рука, а также всегда присутствует сильная резкость в красках. На столах всегда находятся блюдца с одним маленьким предметом: желатином, вкус которого напоминает странникам их любимое блюдо. Этот желатин появляется каждый час, также как и смена картин. Кухня кафетерия полностью пуста, однако имеет отмеченное красной изолентой место. Неизвестно, зачем и кем это место было отмечено. На третьем этаже есть комната Отдыха. Эта комната имеет размеры 5 на 5 метров, синие обои с цветами, серый ковролин и одну лампу по центру. В пределах комнаты можно встретить и искажённые диваны, которые накладываются друг на друга. Второй этаж не имеет особых комнат. Первый этаж имеет лишь одну уникальную структуру, а именно Ресепшн холл. Здесь как раз-таки и находится фонтан и прямоугольный проход. Кроме них, здесь есть стойка с компьютерным терминалом, около которого есть белый телефон. Любые попытки позвонить на любой номер с телефона были провальными. За стойкой ресепшн холла есть люк, который ведёт в архивную комнату. Архивная имеет плиточный пол, металлический потолок, а также бетонные стены бежевого цвета с чёрными плинтусами. По всей комнате расположены стальные стелажи с архивами, которые невозможно прочитать. По всей структуре можно встретить жёлтые люминесцентные лампы, которые издают громкий гул.",
+            tips: "Консус в принципе является пригодным для долгого прибывания благодаря наличию еды и воды, а также отсутствию хищников вроде Caecus Contrahens. Чтобы покинуть Консус вы можете воспользоваться несколькими методами. Прямоугольный проём в комнате с фонтаном на первом этаже это быстрый выход, ведущий в Мендациус. Если найти дыру в полу на первом этаже и залезть в неё, то вы попадёте в Консус-А, однако это не рекомендуется из-за экстримальных условий проживания и отсутствия найденных выходов. В кафетерии вы можете найти дверь, которая ведёт в Пространственный шов (см. Phen_0003) между Этернитасом и Консусом. Аналогичный пространственный шов находится на потолке пятого этажа, однако он уже ведёт в Дит. На лестничном пролёте пятого этажа есть лестница. Она ведёт наверх в Янус-Б.",
+            hazardClass: "Обитаем. Безопасен. Имеет безобидную для человека фауну. Выходы и входы считаются простыми.",
+            },
+        en: {
+            title: "CONSUS",
+            description: "Unlike the previous Liminalities, which were mazes styled after real places, Consus is an attempt to recreate an office building. The building's perimeter is approximately 160 meters, featuring five (5) floors. The fifth and highest floor looks the most like a normal office, but moving downward, the interior becomes heavily distorted until the first floor, which is a chaotic array of empty rooms. Almost all rooms are bare, but one room features a fountain and a dark, rectangular passage serving as the exit. Windows emitting bright, warm light are present in nearly every room. The walls are white concrete, and the carpet color changes by floor: grey on the 5th, beige on the 4th, green on the 3rd, blue on the 2nd, and a mix of grey and blue on the 1st. The tiled ceiling features deactivated fluorescent lights and fire detectors. Water coolers are scattered around; the water tastes like ordinary water mixed with almonds and is safe to drink. A printer sits on the 4th floor, and a nearby room is packed with blank paper. The 2nd floor contains distorted 'STOP' signs, misplaced doors, wires, a pink early-2000s boombox, and mirrors.",
+            biosphere: "Consus is classified as an inhabited and relatively safe Liminal space; aggressive predators, such as the 'Blind Ones,' are not found here. The local fauna consists primarily of evolved synanthropic species—animals that have adapted to human environments (see the NIZFA Evolution Scale). These include small omnivorous rodents—hamsters, mice, chipmunks, and rats—that nest beneath carpeting or in the voids behind ceiling tiles. Additionally, there are colonies of silverfish and dust-dwelling insects that feed on the cellulose found in the piles of paper scattered across the fourth floor. Around the damp basin of the fountain on the first floor, as well as near leaking water coolers, patches of moisture-loving mosses and molds have begun to grow.",
+            structures: "Each floor contains a multitude of unique rooms. The fifth floor houses a conference room bathed in blue light, featuring a 20-meter-long table, approximately 50 chairs, and a projector displaying a presentation written in Chinese. In short, the presentation consists of schizophasia-like ravings, referencing 'Despair' (see Phen_0008), 'Denial' (see Phen_0012), a so-called 'Eye of God,' as well as nonsensical dates and incoherent gibberish. At the end of the presentation, the following text appears in white against a black background: '找到他。直視他的眼睛。他會告訴你誰才是這裡的老大。'—which, translated from Traditional Chinese, reads: 'Find him. Look him straight in the eyes. He will tell you who is in charge here.' This may hold some significance. A reconstructed copy of the presentation can be viewed <a href=\"https://docs.google.com/presentation/d/1VbFD4GQuKR7YR2OzBwazAxzycqjSQ-5xrtB0xRmTXjY/present?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #ff4d4d;\">here</a>. On the fourth floor, there are three structures: the Cross-Connect Room, the Ink Room, and the Cafeteria. The Cross-Connect Room measures approximately 10 by 30 meters and contains numerous servers with tangled white wires. These servers emit heat, which attracts rodents. Any attempt to cut into the servers has failed—not only because of the rats and chipmunks, but also because their physical composition cannot be altered; wire cutters simply break when applied to the cables, and the servers cannot be knocked over or set on fire, no matter how much force is used. The Ink Room is a standard Consus-style chamber, filled with printers and ink. Scattered throughout the ink are sheets of paper covered in text written in Traditional Chinese or Hebrew—text that, when translated, proves to be nothing more than a nonsensical string of words. The Cafeteria features beige and burgundy walls, tiled floors and ceilings, and an assortment of tables, chairs, and paintings. The paintings change every hour. They all appear unnatural—a portrait might have a distorted, melting face, or a figure might be missing an arm—and the colors are always intensely, jarringly sharp. On the tables, one can always find small saucers, each holding a single item: a portion of gelatin that tastes, to any wanderer who consumes it, exactly like their favorite dish. This gelatin, much like the paintings, reappears every hour. The cafeteria’s kitchen is completely empty, save for a spot marked off with red electrical tape. It is unknown who marked this spot or why. On the third floor, there is a Break Room. This room measures 5 by 5 meters and features blue... ...wallpaper with floral patterns, gray carpeting, and a single lamp in the center. Within the room, one may also encounter distorted sofas that appear to be layered or merged on top of one another. The second floor contains no distinct rooms. The first floor features only one unique structure: a reception hall. It is here that a fountain and a rectangular passageway are located. Additionally, there is a counter with a computer terminal, next to which sits a white telephone. All attempts to dial any number from this phone have proven unsuccessful. Behind the reception desk in the lobby, there is a hatch that leads to an archive room. The archive features a tiled floor, a metal ceiling, and beige concrete walls with black baseboards. Throughout the room, there are steel shelving units containing archives that are impossible to read. Throughout the entire structure, one can encounter yellow fluorescent lights that emit a loud humming sound.",
+            tips: "Consus is, in principle, suitable for a long-term stay, thanks to the availability of food and water, as well as the absence of predators like *Caecus Contrahens*. There are several ways to leave Consus. A rectangular opening in the room with the fountain on the first floor serves as a quick exit, leading to Mendacius. If you locate a hole in the floor on the first floor and crawl into it, you will arrive in Consus-A; however, this is not recommended due to the extreme living conditions and the fact that no exits have been discovered there. In the cafeteria, you can find a door that leads to a Spatial seam (see Phen_0003) between Eternitas and Consus. A similar spatial seam is located on the ceiling of the fifth floor, though it leads to Dis.",
+            hazardClass: "Inhabited. Safe. Contains fauna that is harmless to humans. Entrances and exits are considered easy to navigate."
+            }
+        }
+    },
+    {
     id: "LIM_0005-A",
-    type: "satellite",
-    hazard: "CLASS 0",
-    image: "images/Consus-A.jpg",
-    translations: {
-    ru: {
-        title: "КОНСУС-А",
-        description: "Консус-А это довольно мелкий ресторан, который является столовой для офиса, коим является сам Консус. Площадь Консуса-А равна примерно 50 метрам в длину и 20 метрам в ширину, что делает это место довольно мелким. Здесь полно столов и сидушек, рядом с которыми всегда будут картины. Картины эти меняются каждый час, испаряясь и появляясь снова. Освещение здесь имеет желтоватый оттенок, а также издаёт тихий гул. Здесь также присутствует пища, которой является желеобразная субстанция полупрозрачного, белого цвета. На вкус эта масса напоминает то, что вы больше всего любите из пищи, что является довольно интересным. Желе регенерируется вместе с картинами. Вы также можете заметить дверь с табличкой выхода. Эта дверь ведёт в Пространственный шов Этернитаса. Кроме столиков, сидушек, картин и двери, тут ещё есть касса и кухня, у которой никого нет. Сама кухня полностью пуста, однако на ней отмечены красными линиями места, где должны находиться плиты, фритюрницы, духовки и т.п.",
-        tips: "Вы можете войти в проход без двери, из которого вы вошли сюда. Вы войдёте обратно в основную часть Консуса, на четвёртый этаж. Войдя в дверь с табличкой выхода, вы попадёте в Этернитас. И помните. Если вы собираетесь уходить отсюда, то возьмите как можно больше желе.",
-        hazardClass: "Обитаемый"
-    },
-    en: {
-        title: "CONSUS-A",
-        description: "Consus-A is a rather small restaurant that serves as a canteen for the office—the office of Consus itself. Consus-A measures approximately 50 meters in length and 20 meters in width, making it a fairly compact space. It is filled with tables and chairs, always accompanied by paintings. These paintings change every hour, vanishing and then reappearing. The lighting has a yellowish hue and emits a faint, low hum. Food is also available here: a translucent, white, gelatinous substance. Interestingly, this mass tastes exactly like your favorite food. The jelly regenerates along with the paintings. You may also notice a door marked with an «EXIT» sign; this door leads to the Eternitas Spatial Seam. In addition to the tables, chairs, paintings, and the door, there is a checkout counter and a kitchen—though the latter is completely deserted. The kitchen itself is entirely empty, yet red lines are marked on the surfaces to indicate where stoves, deep fryers, ovens, and similar equipment ought to be.",
-        tips: "You can head back through the doorless passageway you arrived from; this will take you back into the main section of Consus, on the fourth floor. If you go through the door marked with an exit sign, you will reach Eternitas. And remember: if you’re planning on leaving, take as much jelly as you can.",
-        hazardClass: "Habitable"
-        }
-    }
-},
-            {
-    id: "LIM_0005-B",
-    type: "satellite",
-    hazard: "CLASS 0",
-    image: "images/Consus-B.jpg",
-    translations: {
-    ru: {
-        title: "КОНСУС-Б",
-        description: "Консус-Б имеет пространство, забитое полками, на которых лежат папки. В папках тут находятся разные бумаги, в которых нельзя прочитать то, что написано. Здесь отсутствуют стены. Здесь есть плиточный пол и бетонный потолок, на котором изредка появляются синие лампы. Эти лампы появляются в очень мелком объёме и иногда могут моргать.",
-        tips: "Отсюда нельзя выйти. Смысл твоего нахождения здесь отсутствует.",
-        hazardClass: "Безжизненный."
-    },
-    en: {
-        title: "CONSUS-B",
-        description: "Consus-B features a space packed with shelves, upon which folders rest. Inside these folders are various documents, though the text written on them is illegible. There are no walls here. The space has a tiled floor and a concrete ceiling, from which blue lamps occasionally emerge. These lamps are quite small and may, at times, flicker.",
-        tips: "You can't leave this place. There is no point for you to be here.",
-        hazardClass: "Lifeless."
-        }
-    }
-},
-                {
-    id: "LIM_0005-C",
     type: "satellite",
     hazard: "CLASS 5-EP",
     image: "images/Consus-C.jpg",
+        structureImages: [
+               
+        ],
     translations: {
     ru: {
-        title: "КОНСУС-В",
-        description: "Консус-В отдалённо напоминает первый этаж своей основной Лиминали, однако он почти полностью разрушен. Тут отсутствует свет полностью. На полу можно найти мусор в больших количествах, который может включать в себя разные вещи: от протухшей еды до использованных презервативов. Кроме того, это место имеет площадь в 50 миллионов кв. миль, что больше основного Консуса примерно в 81 миллиард раз. Стены состоят из грязного бетона, как и пол с потолком. Стены изрисованы разными граффити, а иногда имеет разные записки от уже умерших странников на разных языках. Постепенно, бродя по этим коридорам и комнатам, вы начнёте сходить с ума, и постепенно мутировать. Мутация эта будет долгой и мучительной, и в конечном итоге приведёт к тому, что вы «Отчаятесь» из-за антисанитарии, отсутствия выхода, еды и воды, а также мерзлоты (температура на Консус-В равна -30℃). (см. Phen_0006 для более подробного описания процесса).",
-        tips: "Вам уже нечего делать.",
+        title: "КОНСУС-А",
+        description: "Консус-А отдалённо напоминает первый этаж своей основной Лиминали, однако он почти полностью разрушен. Тут полностью отсутствует освещение, и вместо него порой можно увидеть обнажённое, чёрное небо, с которого падают снежинки. На полу можно найти мусор в больших количествах, который включает в себе разные вещи, обычно, сломанные и ненужные. Изредка тут находили побитые компьютерные терминалы, которых не удавалось включить из-за отсутствия электричества в пределах Консуса-А. Кроме того, это место имеет площадь в 129 499 406 км², что больше основного Консуса примерно в 81 миллиард раз. Стены состоят из грязного бетона, как и пол с частями потолка. Стены имеют более яркий цвет бетона, пол и потолок более тёмный. Стены изрисованы разными граффити, а иногда имеет разные записки от уже умерших странников на разных языках. В записках были записаны последние мысли странников до попадания в Консус-А. Температура на Консусе-А равна -30℃ (-22℉), что делает его довольно холодным, а в сочетании с мусором - ужасным. Постепенно, бродя по этим коридорам и комнатам, странники начинали сходить с ума и постепенно мутировать в вечной мерзлоте. Процесс мутирования является долгим и включает в себя такие изменения, как адаптация к холоду, сильное изменение габоритов некоторых частей тела, а также атрофия глаз. Дальнейшие последствия мутаций неизвестны из-за низкой связи и регрессии странников в животную сторону.",
+        biosphere:"Из-за экстремальных условий Консуса-А (низкие температуры, антисанитария) здесь отсутствует любая флора и фауна, за исключением странных существ с длинными носами, похожих на клюв, когтями, шерстью и у которых нет глаз. Они находятся в состоянии вечного голода и, вероятно, практикуют каннибализм. При встрече с любым странником сущности моментально бросаются на него и, не смотря на язвы, начинают его пожирать. Предполагается, что эти твари являются последствием мутаций в пределах Консуса-А.",
+        structures: "Отсутствуют.",
+        tips: "выход из сектора на данный момент не обнаружен. Категорически запрещено избегать спуска с нижних этажей Консуса, а при попадании внутрь беречь тепло и избегать длительного блуждания, чтобы замедлить мутацию.",
         hazardClass: "Безнадёжный."
     },
     en: {
-        title: "CONSUS-C",
-        description: "Consus-C bears a distant resemblance to the first floor of its primary Liminality, yet it lies almost entirely in ruins. There is a complete absence of light. The floor is strewn with vast quantities of refuse, ranging from spoiled food to used condoms. Furthermore, this space spans 50 million square miles—roughly 81 billion times the size of the original Consus. The walls, floor, and ceiling are all constructed of grimy concrete. The walls are covered in graffiti and, occasionally, notes left in various languages ​​by wanderers who have since perished. As you roam these corridors and chambers, you will gradually lose your sanity and begin to mutate. This mutation is a prolonged and agonizing process, ultimately culminating in a state of utter «despair»: brought on by the unsanitary conditions, the lack of any exit, the absence of food and water, and the freezing cold (temperatures on Consus-C hover at -30°C). (See Phen_0006 for a more detailed description of this process.)",
-        tips: "You can't do anything at this point.",
+        title: "CONSUS-A",
+        description: "Consus-A bears a distant resemblance to the first floor of its primary Liminality, yet it lies almost entirely in ruins. There is a complete absence of artificial lighting; instead, one can occasionally glimpse a stark, black sky from which snowflakes fall. The floor is strewn with vast quantities of debris—a collection of miscellaneous, mostly broken and discarded, items. On rare occasions, damaged computer terminals have been discovered, though they cannot be powered on due to the total lack of electricity within Consus-A. Furthermore, this space spans an area of ​​129,499,406 km²—roughly 81 billion times larger than the primary Consus. The walls, floor, and parts of the ceiling are constructed of grimy concrete; the walls feature a lighter shade, while the floor and ceiling are darker. The walls are covered in graffiti and, at times, notes left by wanderers—now deceased—in various languages. These notes contain the final thoughts of the wanderers before they arrived in Consus-A. The temperature in Consus-A is -30°C (-22°F), rendering it quite cold—a condition made all the more harrowing by the surrounding refuse. As wanderers roam these corridors and chambers, they gradually lose their sanity and begin to mutate amidst the permafrost. This mutation process is a protracted one, involving adaptations such as increased cold tolerance, significant alterations to the dimensions of certain body parts, and the atrophy of the eyes. The ultimate outcome of these mutations remains unknown, owing to the difficulty of communication and the regression of the wanderers toward a feral, animalistic state.",
+        biosphere: "Due to the extreme conditions on Consus-A (low temperatures, unsanitary environment), there is a complete absence of flora and fauna—with the exception of strange, eyeless creatures. These beings possess long, beak-like noses, claws, and fur. They exist in a state of perpetual hunger and likely engage in cannibalism. Upon encountering any wanderer, these entities immediately lunge at them and—ignoring their own open sores—begin to devour them. It is hypothesized that these creatures are the result of mutations that occurred within Consus-A.",
+        structures: "None.",
+        tips: "No exit from the sector has been discovered at this time. It is strictly forbidden to avoid descending from the lower levels of Consus; if you find yourself inside, conserve your body heat and avoid wandering for long periods, so as to slow down the mutation process.",
         hazardClass: "Hopeless."
+        }
+    }
+},
+    {
+         id: "LIM_0005-B",
+    type: "satellite",
+    hazard: "CLASS 0",
+    image: "images/Consus-B-New.jpg",
+        structureImages: [
+               
+        ],
+    translations: {
+    ru: {
+        title: "КОНСУС-Б",
+        description: "Консус-Б является крышей основного Консуса. Пол крыши состоит из тёмного бетона, а перегородки у краёв состоят из рыжего кирпича. За перегородками и над крышей находится «Небо», которое состоит из чистого белого материала, похожего на пластик. Стены и потолок этого неба закрыты белой дымкой, имитирующей туман. Неподалёку от точки входа можно встретить кирпичную коробку с закрытой дверью, за которой находится та же дымка. Любые попытки войти в конструкцию были провальными, поскольку дверь нельзя открыть любыми способами. Если стоять у краёв крыши, то снизу на востоке можно будет заметить полностью чёрный туннель, который является Пространственным швом (см. Phen_0003) между Консусом и Мендациусом. Также в центре крыши находится вертикально-расположенный Пространственный шов между Дитом и Консусом, который имеет такой-же чёрный цвет.",
+        biosphere:"Биосфера в этой Лиминали полностью отсутствует, и из-за этого спутник считается полностью стерильным.",
+        structures: "Отсутствуют.",
+        tips: "Данный Спутник считается безопасным, но из-за плотного, белого тумана порой бывает сложно что-то увидеть. И это может привести вас к гибели, ведь вы можете пойти к краю Януса-Б и упасть вниз, после чего вы разобьётесь об пол. Чтобы выйти, постарайтесь найти люк. Этот люк ведёт обратно в Консус.",
+        hazardClass: "Полностью безжизненный. Безопасный. Вход и выход считается простым."
+    },
+    en: {
+        title: "CONSUS-B",
+        description: "Consus-B serves as the roof of the main Consus structure. The roof’s floor is made of dark concrete, while the perimeter is enclosed by red-brick partitions. Beyond these partitions and above the roof lies a «Sky»—a space composed of a pristine, white, plastic-like material. The walls and ceiling of this «Sky» are obscured by a white haze, which mimics the appearance of fog. Near the entry point, there is a brick enclosure with a closed door; the same haze lies beyond it. All attempts to enter this structure have failed, as the door cannot be opened by any means. From the edge of the roof, looking down toward the east, one can see a completely black tunnel—a Spatial Seam (see Phen_0003) connecting Consus and Mendacius. Additionally, in the center of the roof, there is a vertically oriented Spatial Seam between Dis and Consus, which also appears entirely black.",
+        biosphere: "The biosphere is completely absent in this Liminality, and for this reason, the satellite is considered entirely sterile.",
+        tips: "This satellite is considered safe, but a thick, white fog can sometimes make it difficult to see anything. This could lead to your demise, as you might wander toward the edge of Janus-B and fall off, crashing to the ground below. To leave, try to find a hatch; it leads back to Consus.",
+        hazardClass: "Completely lifeless. Safe. Entry and exit are straightforward."
         }
     }
 },
@@ -311,37 +365,45 @@ image: "images/Falacia.jpg",
 translations: {
 ru: {
     title: "МЕНДАЦИУС",
-    description: "Архитектура Мендациуса изначально покажется любому страннику просто эталоном красоты. Пол состоит из блестящего дерева тёмного оттенка. На полу ковёр, который стелится на миллионы миль. Сверху люстры в виде канделябров с никогда неугасающими свечами. Иногда появляются двери. Они ведут в величественные бальные залы, заполненные людьми. Да только вот… Это чувствуется фальшиво. И вы будете правы, ведь на самом деле эта Лиминаль состоит из очень простых коридоров и комнат, полностью состоящих из одного серого, холодного бетона. На потолке отсутствуют люстры. Вместо них, в Медациусе присутствует освещение без видимого источника. Двери и ковёр полностью отсутствуют. Архитектура состоит из узких коридоров, которые могут очень долго идти вперёд, и иногда иметь проходы либо в другие коридоры, либо-же в огромные пространства промеж коридоров, которые, собственно, и являются «бальными залами». В этих пространствах полно манекенов, которые в иллюзии выполняют роль тех самых «людей», про которых говорилось раннее. Но среди всего этого есть что-то действительно реальное, а именно особый вид Организмов, эксклюзивный для этой Лиминали. Этим видом является Opifex Imitator. Они являются точной копией обычного человека, но с ключевым отличием: полным отсутствием лица и заменой его на слой гладкой кожи. Они ориентируются по эхолокации и не нуждаются в книге. При контакте с человеком они предложат ему выпить или пойти в «Офис Босса», где происходит «Квалификация» (см. Phen_0004). На фото изображена фотография, которая является самой похожей на интерьер иллюзии.",
-    tips: "Идите дальше, если можете. Уже нет пути назад.",
-    hazardClass: "Нелинейная геометрия, психологическое влияние и опасные Организмы"
+    description: "Мендациус представляет собой масштабную сенсорную иллюзию, маскирующую истинную архитектуру сектора. Первоначально пространство воспринимается странником как образец роскоши: полы из полированного тёмного дерева, бесконечные узорчатые ковры, бежевые стены с жёлтыми узорами и потолочные люстры в виде канделябров с неугасающими свечами. Можно увидеть двери и картины, которые выполнены на высочайшем уровне. Однако при объективном приборном анализе выясняется, что сектор состоит из примитивных коридоров и пустых комнат из серого холодного бетона без дверей, ковров и осветительных приборов (рассеянный свет здесь не имеет видимого источника). Планировка подчиняется неэвклидовой геометрии и состоит из длинных узких проходов, соединяющихся друг с другом либо открывающихся в обширные залы.",
+    biosphere: "Большую часть «людей», наблюдаемых в иллюзорных интерьерах сектора, составляют неподвижные или статично расставленные манекены, используемые средой в качестве декораций. Единственным реальным биологическим видом, эндемичным для данной Лиминали, являются безликие мимики Opifex Mendax. Внешне они полностью копируют облик человека, за исключением лица, которое заменено сплошным слоем гладкой кожи. Они ориентируются в пространстве посредством эхолокации, не нуждаются в пище и при контакте со странником настойчиво предлагают ему выпить либо пройти в «Офис Босса». При отказе Opifex Mendax может использовать различные способы манипуляции или-же потянуть странника насильно в «Офис». Изредка можно увидеть и другие организмы, вроде Opifex Conductor или Caecus Contrahens, и они-же имеют свои облики в иллюзорном мире. Кондуиты выглядят опрятными и мускулистыми, а Слепцы изображены как немного обезумевшие люди в чёрных костюмах.",
+    structures: "Мендациус известен своими иллюзорными свойствами, заставляющих странников видеть то, что не является действительным. В пример можно привести «Бальные Залы»: огромные пространства со сценой, где поют люди, столами и стульями, а также высоким потолком. Но при более подробном анализе выясняется, что это просто пустые комнаты без всего, о чём говорилось раннее. На месте людей находятся хаотично расположенные манекены серого цвета, у которых вместо ног - колёса, соединённые металлическими балками. Кроме бальных залов, в Мендациусе можно встретить вестибюли, казино, бары - и все они то-же самое, что и бальные залы вне иллюзии. Исключением, однако, является «Офис Босса» - закрытое помещение, в которое никак нельзя войти обычному человеку без сопровождения Opifex Mendax. Именно в этом «Офисе» происходит «Квалификация» (см. Phen_0004), после которого странники становятся этими самыми Opifex Mendax. Ничего кроме этой информации является известным об этом офисе.",
+    tips: "При встрече с существами вида Opifex Mendax моментально отказывайтесь от любых предложений и уходите в противоположную сторону. При нападении не бойтесь сопротивляться. Единственным выходом отсюда является продвижение в даль. Проходя всё глубже и глубже в Мендациус, странник постепенно перестанет видеть иллюзии, а на левой поверхности в его поле зрения будут прозрачно проходить титры, в которых упоминается имя человека, который проходит это, как «Главный герой». Странники это замечают редко, а если и замечают это, то считают раздражающим. В конце концов, титры прекратятся, иллюзии уйдут, и вы войдёте в финальную точку в списке основных Лиминалей - Скотос.",
+    hazardClass: "Присутствует неэвклидова геометрия, психологическое влияние, а также в фауне только разумные существа, которых можно отнести к хищникам. Опасен. Выход и вход считается простым."
 },
 en: {
     title: "MENDACIUS",
     description: "To any wanderer, the architecture of Mendacius might initially appear to be the very epitome of beauty. The floor is made of polished, dark-toned wood and covered by a carpet that stretches on for millions of miles. Overhead hang chandeliers—candelabra-style fixtures with candles that never burn out. Occasionally, doors appear, leading into grand ballrooms filled with people. And yet… it all feels artificial. You would be right to think so; in reality, this Liminality consists of nothing more than simple corridors and rooms, constructed entirely from cold, gray concrete. There are no chandeliers on the ceiling—instead, Mendacius is illuminated by a light source that remains unseen. The doors and the carpet are entirely absent. The architecture is defined by narrow corridors that can stretch on for great distances, occasionally branching off into other hallways or opening into vast, intermediate spaces—the very areas that appear as «ballrooms». These spaces are filled with mannequins, which, within the illusion, serve as the «people» mentioned earlier. Amidst all this, however, there is something truly real: a specific type of entity unique to this Liminal space, known as Opifex Imitator. These beings are exact replicas of ordinary humans, with one crucial distinction: they lack a face entirely, the area being replaced by a smooth, unbroken layer of skin. They navigate via echolocation and have no need for sustenance. Upon encountering a human, they may offer a drink or invite the individual to the «Boss’s Office» to undergo «Qualification» (see Phen_0004). The image provided is the one that most closely resembles the interior of the illusion.",
-    tips: "Go on, if you can. There is no way back.",
-    hazardClass: "Non-linear geometry, psychological impact and hostile Organisms"
-}
-}
-},
-{
-id: "LIM_0007",
-type: "liminalityM",
-hazard: "CLASS 0",
-image: "images/Scotos.jpg",
-translations: {
-ru: {
-    title: "СКОТОС",
-    description: "Скотос почти-что идентичен Мендациусу, но имеет лишь четыре отличия. Во-первых, здесь отсутствует психологическое воздействие, и Лиминаль выглядит именно так, как она и выглядит на самом деле. Во-вторых, здесь полностью отсутствует освещение. В-третьих, здесь нет жизни и манекенов. И в-четвёртых, здесь есть эвклидова геометрия. Эта Лиминаль является последней в Основном Списке Лиминалей.",
-    tips: "Уже нечего делать.",
-    hazardClass: "Безжизненный."
-},
-en: {
-    title: "SCOTOS",
-    description: "Scotos is almost identical to Mendacius, however, he has some differences. At first, there is no psychological impact. This means that the Liminality looks just like how it actually looks without the illusion. Second of all, there is no light at all. At third, there is nothing alive out here. Not even the mannequins are here. And at fourth, there is also linear geometry. This Liminality is the last on The Main Liminalities list.",
-    tips: "You can't do anything at this point.",
-    hazardClass: "Lifeless."
+    biosphere: "Most of the «people» observed within the sector’s illusory interiors are, in fact, stationary or statically positioned mannequins, utilized by the environment as set dressing. The only true biological species endemic to this Liminality is the faceless mimic known as *Opifex Mendax*. Outwardly, they are perfect replicas of human beings, save for their faces, which are replaced by a seamless expanse of smooth skin. They navigate their surroundings via echolocation and have no need for sustenance; upon encountering a wanderer, they persistently offer them a drink or insist that they accompany them to the 'Boss’s Office.' When a wanderer refuses, an *Opifex Mendax* may employ various forms of manipulation—or simply drag the individual toward the 'Office' by force. Occasionally, other organisms—such as *Opifex Conductor* or *Caecus Contrahens*—may also be encountered, each manifesting in a specific form within this illusory realm: the 'Conductors' appear as well-groomed, muscular figures, while the Blindmen (*Caecus Contrahens*) take the guise of somewhat deranged individuals dressed in black suits.",
+    structures: "Mendacius is known for its illusory properties, which cause wanderers to perceive things that are not actually there. One example is the 'Ballrooms'—vast spaces featuring a stage where people sing, tables and chairs, and high ceilings. Upon closer inspection, however, these turn out to be empty rooms, devoid of any of the aforementioned features. In place of the people, there are gray, chaotically arranged mannequins; instead of legs, they have wheels connected by metal beams. Beyond the ballrooms, one may also encounter lobbies, casinos, and bars—all of which, when stripped of the illusion, are identical to the ballrooms. An exception, however, is the 'Boss’s Office'—a sealed space that an ordinary person cannot enter without being accompanied by an *Opifex Mendax*. It is within this 'Office' that the 'Qualification' (see Phen_0004) takes place, a process after which wanderers themselves become *Opifex Mendax*. Nothing further is known about this office.",
+    tips: "Upon encountering creatures of the *Opifex Mendax* species, immediately decline any offers they make and head in the opposite direction. Do not be afraid to resist if attacked. The only way out is to keep moving forward. As a wanderer ventures deeper and deeper into Mendacius, the illusions will gradually fade; meanwhile, translucent credits will appear within the wanderer’s field of vision—specifically on the left side—identifying the person traversing this space as the 'Main Character.' Wanderers rarely notice this, and those who do generally find it annoying. Eventually, the credits will cease, the illusions will vanish, and you will arrive at the final destination among The Main Liminalities: Scotos.",
+    hazardClass: "Features non-Euclidean geometry and psychological effects; the local fauna consists exclusively of sentient beings that can be classified as predators. Dangerous. Entry and exit are considered straightforward."
     }
-  }
+}
+},
+        {
+        id: "LIM_0007",
+        type: "liminalityM",
+        hazard: "CLASS 0",
+        image: "images/Scotos.jpg",
+        translations: {
+        ru: {
+            title: "СКОТОС",
+            description: "Скотос является архитектурным близнецом Мендациуса, однако полностью лишён его сенсорных иллюзий и энергетической активности, представляя собой истинный, неосвещённый облик данного типа конструкций. Сектор представляет собой бесконечную сеть пустых, холодных коридоров и комнат из голого серого бетона с открытыми прямоугольными проёмами без дверных полотен. В отличие от Мендациуса, в Скотосе полностью отсутствует психологическое воздействие, освещение погружено в абсолютную непроглядную тьму, а пространство подчиняется строгой евклидовой геометрии (см. Глоссарий). Данный сектор замыкает Основной Список Лиминалей НИЗФА.",
+            biosphere: "Отсутствует.",
+            structures: "Отсутствует.",
+            tips: "Выход из Скотоса на данный момент не обнаружен. Категорически не рекомендуется проникать в сектор без мощных автономных источников света и запаса провизии. В условиях полной сенсорной депривации и отсутствия ориентиров перемещение по коридорам не даёт тактического преимущества и лишь ускоряет истощение ресурсов.",
+            hazardClass: "Безнадёжный."
+            },
+        en: {
+            title: "SCOTOS",
+            description: "Skotos is an architectural twin to Mendacius; however, it is entirely devoid of the latter’s sensory illusions and energetic activity, representing the true, unilluminated form of this type of structure. The sector consists of an infinite network of empty, cold corridors and rooms made of bare gray concrete, featuring open rectangular apertures in place of doors. Unlike Mendacius, Skotos exerts no psychological influence whatsoever; it is shrouded in absolute, impenetrable darkness, and the space adheres strictly to Euclidean geometry (see Glossary). This sector concludes the NESBFA's Main Liminalities list.",
+            biosphere: "None.",
+            structures: "None.".
+            tips: "No exit from Scotos has been discovered to date. Entering the sector without powerful, independent light sources and a supply of provisions is strictly discouraged. Given the conditions of total sensory deprivation and the complete absence of landmarks, moving through the corridors offers no tactical advantage and only serves to accelerate the depletion of resources.",
+            hazardClass: "Hopeless."
+            }
+      }
 },
     {
 id: "LIM_0008",
@@ -1185,6 +1247,8 @@ en: {
     }
   } 
 }];
+
+const liminalTypes = ["liminalityM", "liminalityO", "satellite"];
 let currentLanguage = 'ru';
 function changeLanguage(lang) {
     currentLanguage = lang;
@@ -1255,6 +1319,25 @@ function displayDatabase(items) {
         const rawHazardClass = data.hazardClass ? data.hazardClass : (currentLanguage === 'ru' ? '[НЕТ ДАННЫХ]' : '[NO DATA]');
         
         const safeCssClass = item.hazard ? item.hazard.replace(/[^a-zA-Z0-9]+/g, '-').toLowerCase() : 'unstable';
+        const isLiminal = liminalTypes.includes(item.type);
+
+        const biosphereHTML = (isLiminal && data.biosphere)
+        ? `<p class="item-desc"><strong>${ui.biosphereTitle}</strong> ${data.biosphere}</p>`
+        : "";
+
+        const extraImagesHTML = (Array.isArray(item.structureImages) && item.structureImages.length > 0)
+          ? `<div class="places-gallery">
+           ${item.structureImages.map(src => `<img src="${src}" class="item-image" loading="lazy">`).join("")}
+         </div>`
+      : "";
+
+        const structuresHTML = (isLiminal && data.structures)
+        ? `<div class="item-desc">
+           <p><strong>${ui.structuresTitle}</strong> ${data.structures}</p>
+           ${extraImagesHTML}
+         </div>`
+        : "";
+
 
         card.innerHTML = `
             <div class="card-header">
@@ -1270,6 +1353,8 @@ function displayDatabase(items) {
             </div>
 
             <p class="item-desc"><strong>${ui.descTitle}</strong> ${data.description}</p>
+            ${biosphereHTML}
+            ${structuresHTML}
             <div class="item-tips"><strong>${ui.tipsTitle}</strong> ${data.tips}</div>
         `;
         container.appendChild(card);
